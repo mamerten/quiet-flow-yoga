@@ -332,7 +332,7 @@ window.EXERCISES = [
     figure: 'russianPushUpFlow',
     surface: 'ground',
     group: 'push-ups',
-    cue: 'Start in a high plank. Lower into a push-up until your chest is just off the floor. Drop onto one forearm and then the other into a forearm plank, then press back up to your hands, one arm at a time. Keep your body in one straight line the whole way, and lead with the other arm each rep.',
+    cue: 'Start in a high plank. Lower into a push-up until your chest is just off the floor. Drop onto both forearms at the same time into a forearm plank, then press back up to your hands, one arm at a time. Keep your body in one straight line the whole way, and lead with the other arm each rep.',
   },
   {
     id: 'push-up-kick-through',
@@ -379,7 +379,7 @@ window.EXERCISES = [
     surface: 'ground',
     mixedSides: true,
     difficulty: 'H',
-    cue: 'Get into a crab hold: sit with your knees bent and feet flat, hands on the floor behind you with your fingers toward your feet, and press your hips up until they are level with your knees. Lift one foot off the floor with the knee bent and press that foot toward the ceiling, keeping your hips level and not letting them sag or tilt. Lower it and lift the other foot, alternating as you go. This is the harder version of the crab hold.',
+    cue: 'Get into a crab hold: knees bent, feet flat, hands behind you with fingers toward your feet, hips up level with your knees. Lift one foot, knee bent, and press it toward the ceiling, keeping your hips level. Lower it and alternate. The harder crab hold.',
   },
   {
     id: 'bear-to-crab',
@@ -427,7 +427,7 @@ window.EXERCISES = [
     name: 'Side Mountain Climber to Stand',
     figure: 'sideMountainClimberStandFlow',
     surface: 'ground',
-    cue: 'Start in a beast on your hands and feet. Drive one knee up and out wide to the side, planting that foot outside the same-side hand, like a mountain climber stepping wide. Press through your feet and stand all the way up with your hands hanging, then squat or fold back down to the floor and repeat with the other leg, alternating as you go.',
+    cue: 'Start in a beast. Drive one knee up and out wide, planting that foot outside the same-side hand like a mountain climber stepping wide. Press through your feet and stand all the way up, then squat back down to the floor and repeat with the other leg, alternating.',
   },
   {
     id: 'worlds-greatest-stretch',
@@ -444,7 +444,7 @@ window.EXERCISES = [
     surface: 'ground',
     needsWall: true,
     difficulty: 'H',
-    cue: 'Kneel with your back knee in the corner where the floor meets a wall, and let that shin run up the wall behind you. Plant your other foot forward, knee bent about 90 degrees. Sink your hips down, squeeze the back glute, and bring your chest upright. Hold, then switch sides halfway through. A deep stretch through the front of the hip and thigh.',
+    cue: 'Kneel with your back knee in the corner where the floor meets a wall, that shin running up the wall. Plant your other foot forward, knee bent about 90 degrees. Sink your hips, squeeze the back glute, and bring your chest upright. Hold, then switch sides halfway through.',
   },
   {
     id: 'bird-dog',
@@ -510,7 +510,7 @@ window.EXERCISES = [
     sided: true,
     difficulty: 'H',
     group: 'hand-side-planks',
-    cue: 'Get into a one-arm side plank: one hand planted under your shoulder with the arm straight, your body turned to the side, hips lifted high and your bottom leg out wide. Keeping your hips up, swing your top foot back behind your bottom knee, then forward in front of it, and tap the floor. Keep shifting it back and forth, slow and balanced. Switch sides halfway through.',
+    cue: 'Get into a one-arm side plank: hand under your shoulder, arm straight, hips high, bottom leg out wide. Keeping your hips up, swing your top foot back behind your bottom knee, then forward in front of it, tapping the floor. Slow and balanced. Switch sides halfway through.',
   },
   {
     id: 'kneeling-rest',
@@ -576,7 +576,7 @@ window.EXERCISES = [
     figure: 'proneElbowRotationFlow',
     surface: 'ground',
     mixedSides: true,
-    cue: 'Lie on your stomach with your fingers laced behind your head and your elbows resting wide. For more feel, hold a tennis ball in each hand. Lift one elbow up and back toward the corner, turning your chest open and looking along with it, then lower it and lift the other, alternating. Slow and controlled, to unlock your spine and un-round your shoulders.',
+    cue: 'Lie on your stomach, fingers laced behind your head, elbows wide, optionally a tennis ball in each hand. Lift one elbow up and back, turning your chest open and looking along with it, then lower it and lift the other, alternating. Slow and controlled.',
   },
   {
     id: 'tennis-ball-to-toilet-paper-roll',
@@ -612,7 +612,7 @@ window.EXERCISES = [
     name: 'Kick-Through from Beast',
     figure: 'kickThroughBeastFlow',
     surface: 'ground',
-    cue: 'Start in a beast: hands and feet on the floor, knees bent and hovering just off the floor, back flat. Lift one hand and the opposite foot, then rotate your hips and kick that leg through underneath you to the side your hand came off, finishing sitting low with one hand planted behind you, that knee straight out in front and your other knee bent with the foot down. Return to the beast and kick through to the other side, alternating as you go.',
+    cue: 'Start in a beast, hands and feet down, knees hovering. Lift one hand and the opposite foot, rotate your hips, and kick that leg through underneath you, finishing sitting low with one hand behind you, that leg straight out and the other knee bent. Return to the beast and alternate sides.',
   },
   {
     id: 'forward-kick-through',
@@ -620,7 +620,7 @@ window.EXERCISES = [
     figure: 'forwardKickThroughFlow',
     surface: 'ground',
     difficulty: 'H',
-    cue: 'Start in a push-up position. Bring one leg far up toward your chest and hand, then turn your body open and kick your other leg through forward underneath you, finishing sitting low with one hand planted behind you, that leg straight out in front and your first knee bent with the foot down. Return to the push-up position and repeat with the other leg, alternating as you go.',
+    cue: 'Start in a push-up position. Bring one leg far up toward your chest and hand, then turn open and kick your other leg through forward underneath you, finishing sitting low with one hand behind you, that leg straight out and your first knee bent. Return and alternate legs.',
   },
   {
     id: 'mountain-climber-kick-through',
@@ -912,7 +912,7 @@ window.EXERCISES = [
     name: 'Kneeling Lean and Rotate',
     figure: 'kneelingLeanRotateFlow',
     surface: 'ground',
-    cue: 'Kneel on both knees and put your fingertips on your shoulders, elbows out wide. Hinge forward from your hips with a flat back until your chest is about halfway to the floor, and hold that lean. Rotate your upper body so one elbow points up toward the ceiling and the other down toward the floor, then rotate the other way. Slow and controlled, eyes following the top elbow.',
+    cue: 'Kneel with your fingertips on your shoulders, elbows wide. Hinge forward from your hips with a flat back until your chest is halfway to the floor, and hold that lean. Rotate so one elbow points up and the other down, then the other way. Slow, eyes following the top elbow.',
   },
   {
     id: 'toe-squat-hold',
