@@ -284,7 +284,7 @@ window.EXERCISES = [
     figure: 'reversePlank',
     surface: 'ground',
     difficulty: 'H',
-    cue: 'Sit with your legs straight out in front of you and your hands on the floor just behind your hips, fingers pointing toward your feet. Press into your hands and heels and lift your hips until your body is one straight line from shoulders to heels, chest facing the ceiling. Hold, without letting your hips sag.',
+    cue: 'Sit with your legs straight out and your hands on the floor just behind your hips, fingers toward your feet. Press into your hands and heels and lift your hips until your body is one straight line from shoulders to heels, chest facing the ceiling. Hold, without letting your hips sag.',
   },
   {
     id: 'push-up-flow',
@@ -628,7 +628,7 @@ window.EXERCISES = [
     figure: 'mountainClimberKickThroughFlow',
     surface: 'ground',
     difficulty: 'H',
-    cue: 'Start in a high plank. Drive one knee in toward your chest, then the other, quick and light. Then lift one hand and the opposite foot and kick that leg through underneath your body toward the side your hand came off. Bring it back to the plank, do two more mountain climbers, and kick through to the other side.',
+    cue: 'Start in a high plank. Drive one knee in toward your chest, then the other, quick and light. Then lift one hand and the opposite foot and kick that leg through underneath you. Return to the plank, do two more mountain climbers, and kick through to the other side.',
   },
   {
     id: 'shoulder-tap-kick-through',
@@ -731,7 +731,7 @@ window.EXERCISES = [
     surface: 'ground',
     mixedSides: true,
     group: 'ankle-stretches',
-    cue: 'Kneel on one knee with the toes of that foot tucked under and the heel pointing straight up. Front foot flat, hands on the floor for balance. Sit your weight back over the tucked foot until the stretch builds through the ball of the foot, the arch, and up into the ankle. Hold and breathe, and switch sides halfway through.',
+    cue: 'Kneel on one knee with the toes of that foot tucked under and the heel pointing straight up. Front foot flat, hands on the floor for balance. Sit your weight back over the tucked foot until you feel the stretch through the ball of the foot and ankle. Hold and breathe, then switch sides halfway through.',
   },
   {
     id: 'cat-cow-mobility',
@@ -845,7 +845,7 @@ window.EXERCISES = [
     figure: 'singleLegSquatHeelTouchFlow',
     surface: 'standing',
     difficulty: 'H',
-    cue: 'Stand on one leg with the other held just off the floor in front of you. Sit your hips back and bend the standing knee, lowering under control until the heel of your front leg lightly touches the floor without taking any weight. Drive back up to standing. Keep your standing heel down the whole time. Switch legs halfway through.',
+    cue: 'Stand on one leg with the other held just off the floor in front of you. Sit your hips back and bend the standing knee, lowering under control until your front heel lightly touches the floor, taking no weight. Drive back up. Keep your standing heel down. Switch legs halfway through.',
   },
   {
     id: 'standing-quad-stretch',
@@ -905,7 +905,7 @@ window.EXERCISES = [
     name: 'Reverse Nordic Curl',
     figure: 'reverseNordicCurlFlow',
     surface: 'ground',
-    cue: 'Kneel tall with the tops of your feet flat on the floor, soles facing up, and cross your arms over your chest. Keeping your body in one straight line from your knees to your head, with no bend at the hips, lean back as far as you can control, then pull yourself back upright using your thighs. Repeat for reps.',
+    cue: 'Kneel tall with the tops of your feet flat on the floor and your arms crossed over your chest. Keeping your body in one straight line from knees to head, with no bend at the hips, lean back as far as you can control, then pull yourself upright using your thighs. Repeat for reps.',
   },
   {
     id: 'kneeling-lean-rotate',
@@ -1050,7 +1050,7 @@ window.EXERCISES = [
     surface: 'ground',
     mixedSides: true,
     difficulty: 'H',
-    cue: 'Get into a crab with your hands on the floor behind you, fingers toward your feet, and your hips lifted. Lift one foot off the floor and draw that knee up toward your chest, then reach the opposite hand across and touch the knee. Put both back down and repeat with the other leg and hand, alternating as you go.',
+    cue: 'Get into a crab with your hands on the floor behind you, fingers toward your feet, hips lifted. Lift one foot and draw that knee toward your chest, then reach the opposite hand across and touch the knee. Put both back down and repeat with the other leg and hand, alternating.',
   },
   {
     id: 'crab-reach',
