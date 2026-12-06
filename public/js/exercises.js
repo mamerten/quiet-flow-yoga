@@ -85,10 +85,12 @@
 //                  for the person using this app. Shown in the exercise
 //                  reference; the app itself doesn't use it yet.
 //   group          optional: a family of near-identical moves (kicks, punches,
-//                  ninety-ninety, leg-raises, push-ups, ankle-stretches). A run deals at most
-//                  ONE exercise from each group (GROUP_LIMITS, below, raises
-//                  that for a group), so a session can't fill up with four
-//                  kicks. See js/calisthenics-workout.js.
+//                  ninety-ninety, leg-raises, push-ups, squats, slides, ...). A
+//                  run deals at most ONE exercise from each group (GROUP_LIMITS,
+//                  below, raises that for a group), so a session can't fill up
+//                  with four kicks. A string, or a list of strings for a move
+//                  that belongs to more than one group (it counts toward each).
+//                  See js/calisthenics-workout.js.
 //   mixedSides     optional: true if both sides are worked inside the one
 //                  set, left and right mixed together as you go - the
 //                  kickboxing moves. Not paired and not scheduled any
@@ -115,6 +117,7 @@ window.EXERCISES = [
     name: 'Deep Squat Hold',
     figure: 'deepSquat',
     surface: 'standing',
+    group: 'squats',
     cue: 'Sink into a deep squat, feet flat on the floor, chest tall. Reach your arms forward for balance and hold.',
   },
   {
@@ -131,6 +134,7 @@ window.EXERCISES = [
     figure: 'squatKneeDropFlow',
     surface: 'standing',
     difficulty: 'H',
+    group: 'squats',
     cue: 'Sink into a deep squat with your feet fairly close together and your hands clasped in front of your chest. Let one knee sink in toward the floor while both feet stay flat, then bring it back up and let the other one sink. Side to side, slow and controlled.',
   },
   {
@@ -138,6 +142,7 @@ window.EXERCISES = [
     name: 'Squat Hip Pulses',
     figure: 'squatHipPulseFlow',
     surface: 'standing',
+    group: 'squats',
     cue: 'Sink into a deep squat with your arms reaching forward for balance. Press both knees out wide, then let them come back in, and keep pulsing out and in without standing up. Small range, steady pace.',
   },
   {
@@ -198,6 +203,7 @@ window.EXERCISES = [
     name: 'Squat and Twist',
     figure: 'squatTwistFlow',
     surface: 'standing',
+    group: 'squats',
     cue: 'Sink into a squat and keep both hands free. Holding your hips low and square, turn your chest around to one side and sweep that arm away behind you at shoulder height, looking back past your hand as far as you can see. Come back to the middle and twist around the other way.',
   },
   {
@@ -205,6 +211,7 @@ window.EXERCISES = [
     name: 'Calf Raises',
     figure: 'calfRaise',
     surface: 'standing',
+    group: 'ankle-lifts',
     cue: 'Rise up onto the balls of your feet as high as you can, then lower with control. Small range, steady pace.',
   },
   {
@@ -221,6 +228,7 @@ window.EXERCISES = [
     name: 'W-Slide',
     figure: 'wSlideFlow',
     surface: 'standing',
+    group: 'slides',
     cue: 'Arms in a W at your sides, slide them up overhead into a Y, then back down to a W. Keep your low back settled.',
   },
   {
@@ -262,6 +270,13 @@ window.EXERCISES = [
     surface: 'ground',
     difficulty: 'E',
     cue: 'Hold a straight line from head to heels, forearms or hands under your shoulders. Keep your hips level.',
+  },
+  {
+    id: 'extended-plank',
+    name: 'Extended Plank',
+    figure: 'extendedPlank',
+    surface: 'ground',
+    cue: 'Get into a plank, then walk your hands forward as far as you can, arms straight and reaching out in front of your head, until your body is one long, low diagonal. Keep your hips level and your core tight, and hold.',
   },
   {
     id: 'reverse-plank',
@@ -310,6 +325,14 @@ window.EXERCISES = [
     surface: 'ground',
     group: 'push-ups',
     cue: 'Do a push-up. At the top, keep your arms straight and push your hips back toward your heels as far as you can, letting your head drop between your arms. Slide forward into the plank and do the next push-up.',
+  },
+  {
+    id: 'russian-push-up',
+    name: 'Russian Push-Up',
+    figure: 'russianPushUpFlow',
+    surface: 'ground',
+    group: 'push-ups',
+    cue: 'Start in a high plank. Lower into a push-up until your chest is just off the floor. Drop onto one forearm and then the other into a forearm plank, then press back up to your hands, one arm at a time. Keep your body in one straight line the whole way, and lead with the other arm each rep.',
   },
   {
     id: 'push-up-kick-through',
@@ -468,6 +491,7 @@ window.EXERCISES = [
     surface: 'ground',
     sided: true,
     difficulty: 'H',
+    group: 'hand-side-planks',
     cue: 'Prop up on one hand with your arm straight under your shoulder and your body in a straight line, hips lifted. Reach your top arm toward the ceiling. This is the harder version of the elbow side plank.',
   },
   {
@@ -485,6 +509,7 @@ window.EXERCISES = [
     surface: 'ground',
     sided: true,
     difficulty: 'H',
+    group: 'hand-side-planks',
     cue: 'Get into a one-arm side plank: one hand planted under your shoulder with the arm straight, your body turned to the side, hips lifted high and your bottom leg out wide. Keeping your hips up, swing your top foot back behind your bottom knee, then forward in front of it, and tap the floor. Keep shifting it back and forth, slow and balanced. Switch sides halfway through.',
   },
   {
@@ -514,6 +539,7 @@ window.EXERCISES = [
     name: 'Seated Scapular Slides',
     figure: 'seatedScapSlideFlow',
     surface: 'ground',
+    group: 'slides',
     cue: 'Sit cross-legged and tall, arms out to the sides with your elbows bent and palms forward. Slide your arms straight up overhead, reaching tall without letting your ribs flare or your shoulders climb toward your ears, then lower back down. Slow and controlled.',
   },
   {
@@ -893,6 +919,7 @@ window.EXERCISES = [
     name: 'Toe Squat Hold',
     figure: 'toeSquatHold',
     surface: 'standing',
+    group: 'squats',
     cue: 'Squat all the way down onto the balls of your feet with your heels lifted, balancing there with your arms reaching forward and your hands off the floor. Let the stretch work through your toes and the soles of your feet. Hold and breathe.',
   },
   {
@@ -900,6 +927,7 @@ window.EXERCISES = [
     name: 'Squatting Heel Raise',
     figure: 'squattingHeelRaiseFlow',
     surface: 'standing',
+    group: ['squats', 'ankle-lifts'],
     cue: 'Sink into a deep squat with your feet flat and your arms reaching forward for balance. Lift both heels until you are up on the balls of your feet, then lower them back down with control. Stay down in the squat the whole time.',
   },
   {
@@ -1056,6 +1084,7 @@ window.EXERCISES = [
     figure: 'squatOpenReachFlow',
     surface: 'standing',
     mixedSides: true,
+    group: 'squats',
     cue: 'Sink into a wide, deep squat with your feet flat. Plant one hand on the floor between your feet, then open your chest and reach the other arm straight up toward the ceiling, following it with your eyes. Come back down, swap hands, and reach with the other arm.',
   },
   {
@@ -1181,9 +1210,9 @@ window.EXERCISES = [
 ];
 
 // How many exercises of a group one run may deal. A group not listed here is
-// limited to one; the push-ups are allowed two because there are so many of them
-// and they are a favourite.
-window.GROUP_LIMITS = { 'push-ups': 2 };
+// limited to one; the push-ups and the squats are allowed two because there are
+// so many of them.
+window.GROUP_LIMITS = { 'push-ups': 2, 'squats': 2 };
 
 window.exercisesBySurface = function exercisesBySurface(surface) {
   return window.EXERCISES.filter((e) => e.surface === surface);

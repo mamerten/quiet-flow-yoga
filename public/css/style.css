@@ -530,6 +530,44 @@ h1 {
   gap: 4px;
 }
 
+/* End-of-session list (Calisthenics): every exercise you did, in order.
+   Long sessions run to dozens, so the list scrolls inside the card rather
+   than pushing the buttons off the screen. */
+.session-list-wrap {
+  margin: 0 0 18px;
+  text-align: left;
+}
+
+.session-list-title {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+}
+
+.session-list {
+  margin: 0;
+  padding: 8px 12px 8px 36px;
+  max-height: 38vh;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--cream);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.session-list li {
+  padding: 2px 0;
+}
+
+.session-list .sides {
+  color: var(--text-soft);
+  font-size: 0.8rem;
+}
+
 .app-footer {
   margin-top: 16px;
   text-align: center;

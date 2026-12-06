@@ -60,6 +60,8 @@ const skipBtn = document.getElementById('skip-btn');
 const endBtn = document.getElementById('end-btn');
 
 const summaryText = document.getElementById('summary-text');
+const sessionListWrap = document.getElementById('session-list-wrap');
+const sessionList = document.getElementById('session-list');
 const restartBtn = document.getElementById('restart-btn');
 const homeBtn = document.getElementById('home-btn');
 
@@ -377,14 +379,44 @@ function advance() {
   startCountdown(state.index);
 }
 
+// Calisthenics only: fill the "What you did" list on the complete screen with
+// the exercises dealt this session, in order, so the ones that need fixing or
+// changing can be spotted while they are fresh. A left/right pair is one line
+// ("both sides"); a session that stops between the two sides says "left only".
+// `count` is how many segments were actually reached (the sequencer may have
+// dealt one more for the "Next:" preview, which was never done).
+function renderSessionList(count) {
+  sessionList.textContent = '';
+  const done = state.segments.slice(0, count);
+  done.forEach((seg, i) => {
+    if (seg.side === 'right' && i > 0 && done[i - 1].side === 'left' && done[i - 1].pose.id === seg.pose.id) {
+      return; // the second half of a pair already shown on the line above
+    }
+    const li = document.createElement('li');
+    li.textContent = seg.pose.name;
+    if (seg.side === 'left') {
+      const next = done[i + 1];
+      const both = next && next.side === 'right' && next.pose.id === seg.pose.id;
+      const note = document.createElement('span');
+      note.className = 'sides';
+      note.textContent = both ? ' (both sides)' : ' (left only)';
+      li.appendChild(note);
+    }
+    sessionList.appendChild(li);
+  });
+}
+
 function finishWorkout() {
   clearInterval(state.timerId);
   stopNarration();
   stopVoiceControlIfActive();
   releaseWakeLock();
   overallProgressBar.style.width = '100%';
+  // The list belongs to Calisthenics only; a yoga practice is a fixed sequence.
+  sessionListWrap.classList.toggle('hidden', state.mode !== 'calisthenics');
   if (state.mode === 'calisthenics') {
     const count = state.index + 1;
+    renderSessionList(count);
     summaryText.textContent = `Great job — you completed your ${state.totalMinutes}-minute session (${count} exercise${count === 1 ? '' : 's'}).`;
     if (narrationOn) narrate('complete-calisthenics', 'Great job. You completed your session.');
   } else {

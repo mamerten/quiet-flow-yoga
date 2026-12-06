@@ -1101,6 +1101,42 @@ window.FIGURES = {
     stick(KICK_THROUGH),
   ]),
 
+  // C145 - 3-frame flip book, side view on the plank base: plank, down to the
+  // bottom of the push-up, then dropped onto the forearms (Russian Push-Up). The
+  // first two frames are pushUpFlow's own; the third is a forearm plank - elbows
+  // on the floor under the shoulders, forearms lying forward, body lower than
+  // at the bottom of the push-up - and the loop back to frame one is the press
+  // up to the hands. A side view cannot show the arms going down one at a time,
+  // so the three heights (hands up, chest low, forearms) carry it.
+  russianPushUpFlow: animatedFigure([
+    stick(PLANK),
+    stick({
+      head: [16, 66], headR: 7, neck: [24, 72], hip: [58, 92],
+      arms: [[[32, 92], [24, 110]]],
+      legs: [[[76, 101], [92, 110]]],
+      prop: GROUND(8, 98, 112),
+    }),
+    stick({
+      head: [10, 80], headR: 7, neck: [18, 86], hip: [58, 100],
+      arms: [[[18, 110], [2, 110]]],
+      legs: [[[76, 105], [92, 111]]],
+      prop: GROUND(8, 98, 112),
+    }),
+  ]),
+
+  // C146 - single frame, side view: a long plank. The hands are walked well out
+  // in front of the head, arms straight, and the body is one low diagonal from
+  // the head between the arms to the heels (Extended Plank). It is a hold, so
+  // one frame. A real body is longer than the frame is wide once the arms reach
+  // forward, so the limbs are drawn about 15% short of plankFlow's to fit; the
+  // hands, shoulders, hips and heels keep their true order and the same floor.
+  extendedPlank: svg(stick({
+    head: [23, 70], headR: 7, neck: [32, 76], hip: [62, 96],
+    arms: [[[18, 93], [4, 110]]],
+    legs: [[[79, 103], [96, 110]]],
+    prop: GROUND(2, 100, 112),
+  })),
+
   // C118 - 2-frame flip book, side view: standing tall, then sat back and down
   // until the thighs are level with the floor, arms reaching forward to
   // balance (Bodyweight Squat). The plain squat every other squat here is a

@@ -100,9 +100,9 @@ const SUBSECTIONS = {
     ]],
     ['Chest down', [
       // planks and push-ups
-      'plank-hold', 'shoulder-taps', 'push-up-flow', 'shoulder-tap-push-up', 'wide-push-up',
+      'plank-hold', 'extended-plank', 'shoulder-taps', 'push-up-flow', 'shoulder-tap-push-up', 'wide-push-up',
       'spiderman-push-up', 'pike-push-up', 'crawl-position-push-up', 'scapular-pushup',
-      'push-up-lunge-reach', 'push-up-knee-forward', 'push-up-hips-back', 'push-up-kick-through', 'push-up-side-plank',
+      'push-up-lunge-reach', 'push-up-knee-forward', 'push-up-hips-back', 'russian-push-up', 'push-up-kick-through', 'push-up-side-plank',
       'side-plank', 'side-plank-hand', 'side-curl', 'side-plank-leg-shift',
       'plank-opposite-toe-touch', 'kick-through', 'kick-through-from-beast', 'forward-kick-through', 'mountain-climber-kick-through',
       'shoulder-tap-kick-through', 'mountain-climber', 'side-mountain-climber-to-stand', 'burpee',
@@ -154,10 +154,13 @@ function figureCell(e) {
 
 const GROUP_NAMES = {
   kicks: 'kicks', punches: 'punches', 'ninety-ninety': '90/90s', 'leg-raises': 'leg raises and sweeps', 'push-ups': 'push-ups', 'ankle-stretches': 'ankle stretches',
+  squats: 'squats', slides: 'slides', 'ankle-lifts': 'ankle lifts', 'hand-side-planks': 'side planks on the hand',
 };
+// An exercise's `group` is one name or a list of names (a move can be in two).
+const groupsOf = (e) => (e.group ? [].concat(e.group) : []);
 const notes = (e) => [
   e.needsWall && 'needs a wall',
-  e.group && `max ${(window.GROUP_LIMITS || {})[e.group] || 1} per session: ${GROUP_NAMES[e.group] || e.group}`,
+  ...groupsOf(e).map((g) => `max ${(window.GROUP_LIMITS || {})[g] || 1} per session: ${GROUP_NAMES[g] || g}`),
 ].filter(Boolean);
 
 const groups = {};
@@ -230,14 +233,17 @@ for (const key of GROUP_ORDER) {
 // same data the app deals from (each exercise's `group`, plus GROUP_LIMITS), so
 // the page can't say one thing while the app does another. Order here is the
 // order they are listed in; a group missing from it is still shown, last.
-const RULE_ORDER = ['push-ups', 'kicks', 'punches', 'ninety-ninety', 'leg-raises', 'ankle-stretches'];
+const RULE_ORDER = [
+  'push-ups', 'squats', 'kicks', 'punches', 'ninety-ninety', 'leg-raises',
+  'ankle-stretches', 'ankle-lifts', 'slides', 'hand-side-planks',
+];
 const groupLimit = (g) => (window.GROUP_LIMITS || {})[g] || 1;
-const usedGroups = [...new Set(exercises.filter((e) => e.group).map((e) => e.group))];
+const usedGroups = [...new Set(exercises.flatMap(groupsOf))];
 const unlisted = usedGroups.filter((g) => !RULE_ORDER.includes(g));
 if (unlisted.length) console.warn(`Groups not in RULE_ORDER, shown last: ${unlisted.join(', ')}`);
 const ruleGroups = [...RULE_ORDER.filter((g) => usedGroups.includes(g)), ...unlisted];
 const groupRows = ruleGroups.map((g) => {
-  const members = exercises.filter((e) => e.group === g);
+  const members = exercises.filter((e) => groupsOf(e).includes(g));
   const names = members
     .map((e) => esc(e.name) + (e.sided ? ' <span class="pair">(left + right)</span>' : ''))
     .join(' <span class="sep">&middot;</span> ');
@@ -248,7 +254,14 @@ const groupRows = ruleGroups.map((g) => {
         <td class="g-members">${names} <span class="count">(${members.length})</span></td>
       </tr>`;
 }).join('');
-const grouped = exercises.filter((e) => e.group).length;
+const grouped = exercises.filter((e) => groupsOf(e).length).length;
+// Moves in more than one group, spelled out so the overlap is never a surprise.
+const overlaps = exercises.filter((e) => groupsOf(e).length > 1);
+const overlapNote = overlaps.length
+  ? `<li><strong>A move can be in two groups.</strong> ${overlaps.map((e) => `${esc(e.name)} counts as ${
+      groupsOf(e).map((g) => esc(GROUP_NAMES[g] || g)).join(' and ')}`).join('; ')
+    }. It uses up a place in <em>each</em>, and is skipped once <em>either</em> is full.</li>`
+  : '';
 const rulesSection = `
   <section class="rules">
     <h2>Session rules: groups that never repeat</h2>
@@ -265,6 +278,7 @@ const rulesSection = `
       <li><strong>The limit is per session.</strong> Once a group has used up its max, the rest of
         its moves are skipped for the whole session, however long it runs. Which ones come up is random.</li>
       <li><strong>A left + right pair counts as one move.</strong> The two sides always come back to back.</li>
+      ${overlapNote}
       <li><strong>Everything else is unlimited.</strong> The ${exercises.length - grouped} moves in no group
         (the crabs, the kick-throughs, the planks and so on) can come up any number of times.</li>
       <li><strong>The same move never comes up twice in a row.</strong></li>

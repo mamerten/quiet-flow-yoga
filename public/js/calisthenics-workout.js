@@ -19,9 +19,11 @@
 // Within a session nothing repeats until the whole deck has been dealt.
 //
 // Groups: a few families of near-identical moves (the kicks, the punches, the
-// 90/90s, the leg raises and sweeps, the push-ups) carry a `group` in
-// exercises.js, and a run deals at most ONE exercise from each - or the number
-// in window.GROUP_LIMITS where a family is allowed more (the push-ups: two).
+// 90/90s, the leg raises and sweeps, the push-ups, the squats, ...) carry a
+// `group` in exercises.js, and a run deals at most ONE exercise from each - or
+// the number in window.GROUP_LIMITS where a family is allowed more (the push-ups
+// and the squats: two). A move may be in more than one group (`group` can be a
+// list); it then counts toward every one of them.
 // Picked fairly at random, four kicks in one 25-exercise session is ordinary
 // luck, and it reads as the app being stuck on kicks. The first of a group to
 // be dealt counts toward its limit; once the limit is reached the rest of that
@@ -76,7 +78,11 @@ window.createCalisthenicsSequencer = function createCalisthenicsSequencer(filter
   let pendingRightSide = null; // sided exercise whose right side comes next
   const groupCount = new Map(); // how many of each group have been dealt this run
   const limitOf = (g) => (window.GROUP_LIMITS && window.GROUP_LIMITS[g]) || 1;
-  const eligible = (e) => !(e.group && (groupCount.get(e.group) || 0) >= limitOf(e.group));
+  // `group` is one name or a list of names. A move in two groups (Squatting
+  // Heel Raise is both a squat and an ankle lift) counts toward both, and is
+  // skipped as soon as EITHER is full.
+  const groupsOf = (e) => (e.group ? [].concat(e.group) : []);
+  const eligible = (e) => groupsOf(e).every((g) => (groupCount.get(g) || 0) < limitOf(g));
 
   // The next exercise from the deck, passing over any whose group has already
   // used up its limit this run (those are dropped, not put back). The deck can only
@@ -117,7 +123,7 @@ window.createCalisthenicsSequencer = function createCalisthenicsSequencer(filter
         }
       }
       lastId = exercise.id;
-      if (exercise.group) groupCount.set(exercise.group, (groupCount.get(exercise.group) || 0) + 1);
+      for (const g of groupsOf(exercise)) groupCount.set(g, (groupCount.get(g) || 0) + 1);
 
       if (exercise.sided) {
         pendingRightSide = exercise; // due on the very next call, immediately
