@@ -1106,9 +1106,9 @@ window.FIGURES = {
   // first two frames are pushUpFlow's own; the third is a forearm plank - elbows
   // on the floor under the shoulders, forearms lying forward, body lower than
   // at the bottom of the push-up - and the loop back to frame one is the press
-  // up to the hands. The arms drop onto the forearms together and press back up
-  // one at a time; a side view shows the near arm only, so the three heights
-  // (hands up, chest low, forearms) are what it carries.
+  // up to the hands. Both arms drop onto the forearms together and press back up
+  // together, so a side view shows it honestly: the three heights (hands up,
+  // chest low, forearms) are the whole movement.
   russianPushUpFlow: animatedFigure([
     stick(PLANK),
     stick({

@@ -622,20 +622,34 @@ h1 {
     grid-template-columns: repeat(4, 1fr);
   }
 
+  /* Vertical space is tight here (a phone browser's toolbars eat much of an
+     ~390px screen), so the card, progress rows, and cue spacing are all
+     tightened: the Next button has to stay on screen without scrolling,
+     even for the longest cue. */
   .workout-card {
-    padding-top: 12px;
+    padding: 8px 16px;
+  }
+
+  .overall-progress {
+    margin-bottom: 8px;
+  }
+
+  .step-row {
+    margin-bottom: 4px;
   }
 
   .workout-body {
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 24px;
+    gap: 14px;
     text-align: left;
   }
 
+  /* Fixed narrow figure column (not a % of the width) so the text column
+     gets the rest: a wider text column means fewer wrapped cue lines. */
   .workout-left {
-    flex: 0 0 32%;
+    flex: 0 0 130px;
     margin-bottom: 0;
   }
 
@@ -645,8 +659,8 @@ h1 {
   }
 
   .figure-host {
-    width: 120px;
-    height: 140px;
+    width: 110px;
+    height: 120px;
     margin: 0 auto;
   }
 
@@ -656,7 +670,8 @@ h1 {
 
   .cue {
     min-height: 0;
-    margin-bottom: 10px;
+    line-height: 1.35;
+    margin-bottom: 6px;
   }
 
   .time-left {
@@ -674,6 +689,6 @@ h1 {
   }
 
   .app-footer {
-    margin-top: 10px;
+    margin-top: 4px;
   }
 }
