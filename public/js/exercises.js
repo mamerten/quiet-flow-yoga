@@ -332,7 +332,7 @@ window.EXERCISES = [
     figure: 'russianPushUpFlow',
     surface: 'ground',
     group: 'push-ups',
-    cue: 'Start in a high plank. Lower into a push-up until your chest is just off the floor. Drop onto both forearms at the same time into a forearm plank, then press back up onto both hands together. Keep your body in one straight line the whole way.',
+    cue: 'Start in a high plank. Lower into a push-up until your chest is just off the floor. From that low position, drop onto both forearms at once, letting your toes slide back a little as your body shifts back. Then press back up onto both hands together. Keep your body in one straight line.',
   },
   {
     id: 'push-up-kick-through',

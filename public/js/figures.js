@@ -1108,20 +1108,21 @@ window.FIGURES = {
   // at the bottom of the push-up - and the loop back to frame one is the press
   // up to the hands. Both arms drop onto the forearms together and press back up
   // together, so a side view shows it honestly: the three heights (hands up,
-  // chest low, forearms) are the whole movement.
+  // chest low, forearms) are the whole movement. In the forearm frame the body
+  // has shifted back and the toes with it, which is how the elbows find the floor.
   russianPushUpFlow: animatedFigure([
-    stick(PLANK),
+    stick(Object.assign({}, PLANK, { prop: GROUND(8, 100, 112) })),
     stick({
       head: [16, 66], headR: 7, neck: [24, 72], hip: [58, 92],
       arms: [[[32, 92], [24, 110]]],
       legs: [[[76, 101], [92, 110]]],
-      prop: GROUND(8, 98, 112),
+      prop: GROUND(8, 100, 112),
     }),
     stick({
-      head: [10, 80], headR: 7, neck: [18, 86], hip: [58, 100],
-      arms: [[[18, 110], [2, 110]]],
-      legs: [[[76, 105], [92, 111]]],
-      prop: GROUND(8, 98, 112),
+      head: [15, 80], headR: 7, neck: [23, 86], hip: [63, 100],
+      arms: [[[23, 110], [7, 110]]],
+      legs: [[[81, 105], [97, 111]]],
+      prop: GROUND(8, 100, 112),
     }),
   ]),
 
