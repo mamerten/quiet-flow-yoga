@@ -154,7 +154,7 @@ function figureCell(e) {
 
 const GROUP_NAMES = {
   kicks: 'kicks', punches: 'punches', 'ninety-ninety': '90/90s', 'leg-raises': 'leg raises and sweeps', 'push-ups': 'push-ups', 'ankle-stretches': 'ankle stretches',
-  squats: 'squats', slides: 'slides', 'ankle-lifts': 'ankle lifts', 'hand-side-planks': 'side planks on the hand',
+  squats: 'squats', slides: 'slides', 'ankle-lifts': 'ankle lifts', 'hand-side-planks': 'side planks on the hand', 'gate-openers': 'gate openers',
 };
 // An exercise's `group` is one name or a list of names (a move can be in two).
 const groupsOf = (e) => (e.group ? [].concat(e.group) : []);
@@ -235,7 +235,7 @@ for (const key of GROUP_ORDER) {
 // order they are listed in; a group missing from it is still shown, last.
 const RULE_ORDER = [
   'push-ups', 'squats', 'kicks', 'punches', 'ninety-ninety', 'leg-raises',
-  'ankle-stretches', 'ankle-lifts', 'slides', 'hand-side-planks',
+  'ankle-stretches', 'ankle-lifts', 'slides', 'hand-side-planks', 'gate-openers',
 ];
 const groupLimit = (g) => (window.GROUP_LIMITS || {})[g] || 1;
 const usedGroups = [...new Set(exercises.flatMap(groupsOf))];

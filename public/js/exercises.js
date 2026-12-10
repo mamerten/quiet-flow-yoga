@@ -801,6 +801,7 @@ window.EXERCISES = [
     name: 'Standing Hip Opener',
     figure: 'hipOpenerFlow',
     surface: 'standing',
+    group: 'gate-openers',
     cue: 'Stand tall with your hands on your hips. Lift one knee up in front of you, then open it out to the side as slowly as you can, pausing at the end of the range before you set the foot down. Stay in control the whole way and keep the standing leg quiet. Alternate legs.',
   },
   {
@@ -1106,6 +1107,7 @@ window.EXERCISES = [
     name: 'Open the Gate',
     figure: 'openGateFlow',
     surface: 'standing',
+    group: 'gate-openers',
     mixedSides: true,
     cue: 'Stand tall with your arms out to the sides for balance. Drive one knee up and whip it out and around to the side in one fast circle, as if kicking a gate open, and plant the foot back down. Go straight into the other leg. This one is quick and punchy, not slow and careful.',
   },
