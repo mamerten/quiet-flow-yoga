@@ -786,8 +786,7 @@ window.EXERCISES = [
     name: 'Single-Leg Romanian Deadlift',
     figure: 'singleLegRdlFlow',
     surface: 'standing',
-    sided: true,
-    cue: 'Stand on one leg with a soft knee. Hinge forward from the hip, letting your other leg reach straight back as your chest lowers, until your body is close to level. Keep your hips square to the floor, then squeeze the standing glute to come back up.',
+    cue: 'Stand on one leg with a soft knee. Hinge forward from the hip, letting your other leg reach straight back as your chest lowers, until your body is close to level. Keep your hips square to the floor, then squeeze the standing glute to come back up. Switch legs halfway through.',
   },
   {
     id: 'touch-the-potato',
