@@ -73,7 +73,7 @@ const SUBSECTIONS = {
       'w-slide', 'l-pull', 't-raise', 'y-raise', 'front-arm-circles', 'standing-torso-twist',
       'calf-raises', 'single-leg-balance', 'standing-lateral-leg-raise', 'touch-the-potato',
       'standing-quad-stretch',
-      'wall-ankle-stretch', 'standing-hip-opener', 'open-the-gate', 'a-skips', 'single-leg-hops',
+      'wall-ankle-stretch', 'standing-hip-opener', 'open-the-gate', 'a-skips', 'single-leg-hops', 'high-knees', 'jumping-jacks',
     ]],
     ['Squatting', [
       'bodyweight-squat', 'deep-squat-hold', 'toe-squat-hold', 'squatting-heel-raise',
@@ -100,10 +100,10 @@ const SUBSECTIONS = {
     ]],
     ['Chest down', [
       // planks and push-ups
-      'plank-hold', 'extended-plank', 'shoulder-taps', 'push-up-flow', 'shoulder-tap-push-up', 'wide-push-up',
+      'plank-hold', 'extended-plank', 'extended-plank-side-kick', 'shoulder-taps', 'push-up-flow', 'shoulder-tap-push-up', 'wide-push-up',
       'spiderman-push-up', 'pike-push-up', 'crawl-position-push-up', 'scapular-pushup',
-      'push-up-lunge-reach', 'push-up-knee-forward', 'push-up-hips-back', 'russian-push-up', 'push-up-kick-through', 'push-up-side-plank',
-      'side-plank', 'side-plank-hand', 'side-curl', 'side-plank-leg-shift',
+      'push-up-lunge-reach', 'push-up-knee-forward', 'push-up-hips-back', 'russian-push-up', 'lizard-push-up', 'push-up-kick-through', 'push-up-side-plank',
+      'side-plank', 'side-plank-hand', 'side-curl', 'side-plank-leg-shift', 'elevated-clamshell', 'rib-cage-expansion',
       'plank-opposite-toe-touch', 'kick-through', 'kick-through-from-beast', 'forward-kick-through', 'mountain-climber-kick-through',
       'shoulder-tap-kick-through', 'mountain-climber', 'side-mountain-climber-to-stand', 'burpee',
       'down-up-dogs', 'bear-crawl',
@@ -112,7 +112,7 @@ const SUBSECTIONS = {
       'kneeling-thoracic-rotation', 'kneeling-rest',
       // kneeling and low lunges
       'worlds-greatest-stretch', 'lunge-reach-twist', 'couch-stretch',
-      'kneeling-ankle-stretch', 'kneeling-hip-hinge', 'reverse-nordic-curl', 'kneeling-lean-rotate',
+      'kneeling-ankle-stretch', 'kneeling-hip-hinge', 'kneeling-rock-back', 'reverse-nordic-curl', 'kneeling-lean-rotate',
       'squat-roll-hip-lift',
       // face down
       'superman-hold', 'prone-w-rotation', 'prone-elbow-rotation', 'tennis-ball-to-toilet-paper-roll',

@@ -1198,6 +1198,56 @@ window.EXERCISES = [
     needsBar: true,
     cue: 'Hang from a bar with arms straight, then pull your chin up and over the bar, elbows driving down and back. Lower with control.',
   },
+  {
+    id: 'high-knees',
+    name: 'High Knees',
+    figure: 'highKneesFlow',
+    surface: 'standing',
+    cue: 'Run on the spot, driving your knees up to hip height one after the other. Stay on the balls of your feet with your chest tall, and pump your arms. Quick and steady.',
+  },
+  {
+    id: 'jumping-jacks',
+    name: 'Jumping Jacks',
+    figure: 'jumpingJackFlow',
+    surface: 'standing',
+    cue: 'Start with your feet together and arms by your sides. Jump your feet out wide as you swing your arms overhead, then jump back in. Stay light on the balls of your feet.',
+  },
+  {
+    id: 'extended-plank-side-kick',
+    name: 'Extended Plank to Side Kick',
+    figure: 'extendedPlankSideKickFlow',
+    surface: 'ground',
+    cue: 'Start in an extended plank, hands well out in front of your head. Walk your feet in, lift one hand, turn your hips and kick the opposite leg out to the side, sitting low. Return to the long plank and kick to the other side.',
+  },
+  {
+    id: 'lizard-push-up',
+    name: 'Lizard Push-Up',
+    figure: 'lizardPushUpFlow',
+    surface: 'ground',
+    group: 'push-ups',
+    cue: 'From a push-up position, step one foot up outside your hand, as far forward as you can, foot flat. Keeping your hips low, lower your chest to the floor and press back up. Switch legs halfway through.',
+  },
+  {
+    id: 'elevated-clamshell',
+    name: 'Elevated Clamshell',
+    figure: 'elevatedClamshellFlow',
+    surface: 'ground',
+    cue: 'Lie on your side, propped on your forearm, knees bent. Press your bottom knee into the floor and lift your hips. Holding them up, raise your top leg with the knee bent, opening like a clamshell, then lower it. Switch sides halfway through.',
+  },
+  {
+    id: 'rib-cage-expansion',
+    name: 'Rib Cage Expansion',
+    figure: 'ribCageExpansionFlow',
+    surface: 'ground',
+    cue: 'Set up in a side plank on your forearm and knees. Reach your top arm to the ceiling, then sweep it up and over your head, breathing into your ribs as they open. Bring it back as you breathe out. Switch sides halfway through.',
+  },
+  {
+    id: 'kneeling-rock-back',
+    name: 'Kneeling Rock-Back',
+    figure: 'kneelingRockBackFlow',
+    surface: 'ground',
+    cue: 'Kneel with one foot forward and press your hips ahead to stretch the back hip. Then rock back toward your rear heel, straightening the front leg, toes up, and fold over it. Rock slowly between the two. Switch legs halfway through.',
+  },
 ];
 
 // How many exercises of a group one run may deal. A group not listed here is

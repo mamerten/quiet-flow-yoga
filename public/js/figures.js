@@ -1139,6 +1139,144 @@ window.FIGURES = {
     prop: GROUND(2, 100, 112),
   })),
 
+  // C147 - 2-frame flip book, side view facing right, at running speed: one knee
+  // driven up to hip height on the ball of the other foot, then the mid-stride
+  // change with both feet off the floor (High Knees). Drawn from the side so it
+  // does not read as A-Skips, which is the same knee seen from the front.
+  highKneesFlow: animatedFigure([
+    stick({
+      head: [50, 16], headR: 7, neck: [48, 28], hip: [46, 76],
+      arms: [[[36, 46], [46, 58]], [[62, 44], [70, 28]]],
+      legs: [[[46, 101], [44, 125]], [[72, 74], [68, 101]]],
+      prop: FLOOR_STAND,
+      extra: BONE(44, 125, 51, 132, W.foot[0], W.foot[1]),
+    }),
+    stick({
+      head: [50, 11], headR: 7, neck: [48, 23], hip: [46, 71],
+      arms: [[[46, 46], [58, 54]], [[50, 44], [62, 48]]],
+      legs: [[[58, 92], [42, 106]], [[50, 96], [38, 116]]],
+      prop: FLOOR_STAND,
+    }),
+  ], { fast: true }),
+
+  // C148 - 2-frame flip book, front view, fast: feet together with the arms by
+  // the sides, then feet jumped wide with the arms overhead (Jumping Jacks).
+  jumpingJackFlow: animatedFigure([
+    stick({
+      ...STAND_FRONT,
+      arms: [[[33, 56], [31, 80]], [[67, 56], [69, 80]]],
+      legs: [[[47, 106], [46, 133]], [[53, 106], [54, 133]]],
+      prop: FLOOR_STAND,
+    }),
+    stick({
+      ...STAND_FRONT,
+      arms: [[[24, 16], [40, 3]], [[76, 16], [60, 3]]],
+      legs: [[[35, 104], [22, 130]], [[65, 104], [78, 130]]],
+      prop: FLOOR_STAND,
+    }),
+  ], { fast: true }),
+
+  // C149 - 3-frame flip book, side view: the long plank (extendedPlank's own
+  // shape), the feet walked in with the hands still out, then one leg kicked
+  // through to the side with the hips sat low on one hand (Extended Plank to
+  // Side Kick).
+  extendedPlankSideKickFlow: animatedFigure([
+    stick({
+      head: [23, 70], headR: 7, neck: [32, 76], hip: [62, 96],
+      arms: [[[18, 93], [4, 110]]],
+      legs: [[[79, 103], [96, 110]]],
+      prop: GROUND(2, 100, 112),
+    }),
+    stick({
+      head: [23, 68], headR: 7, neck: [32, 74], hip: [58, 78],
+      arms: [[[19, 92], [6, 110]]],
+      legs: [[[52, 106], [76, 110]], [[46, 103], [68, 110]]],
+      prop: GROUND(2, 100, 112),
+    }),
+    stick({
+      head: [26, 56], headR: 7, neck: [24, 68], hip: [50, 94],
+      arms: [[[21, 89], [19, 110]], [[36, 84], [42, 70]]],
+      legs: [[[72, 82], [80, 110]], [[73, 91], [96, 88]]],
+      prop: GROUND(2, 100, 112),
+    }),
+  ]),
+
+  // C150 - 2-frame flip book, side view on the plank base: a push-up with one
+  // foot planted up beside the hands, at the top and then with the chest down
+  // and that knee out by the elbow (Lizard Push-Up).
+  lizardPushUpFlow: animatedFigure([
+    stick({
+      head: [16, 52], headR: 7, neck: [24, 58], hip: [58, 84],
+      arms: [[[24, 84], [24, 110]]],
+      legs: [[[76, 97], [92, 110]], [[35, 78], [42, 110]]],
+      prop: GROUND(8, 100, 112),
+    }),
+    stick({
+      head: [16, 80], headR: 7, neck: [24, 86], hip: [58, 98],
+      arms: [[[40, 88], [24, 110]]],
+      legs: [[[76, 104], [92, 110]], [[38, 74], [44, 110]]],
+      prop: GROUND(8, 100, 112),
+    }),
+  ]),
+
+  // C151 - 2-frame flip book, seen from the front: side-lying on the forearm
+  // and the bottom knee with the hips held up, the top leg lying along the
+  // bottom one, then lifted with the knee bent (Elevated Clamshell). Only the
+  // top leg moves.
+  elevatedClamshellFlow: animatedFigure([
+    stick({
+      head: [18, 58], headR: 7, neck: [27, 68], hip: [52, 86],
+      arms: [[[25, 112], [8, 112]], [[42, 68], [50, 84]]],
+      legs: [[[66, 112], [92, 108]], [[72, 96], [94, 96]]],
+      prop: GROUND(4, 98, 116),
+    }),
+    stick({
+      head: [18, 58], headR: 7, neck: [27, 68], hip: [52, 86],
+      arms: [[[25, 112], [8, 112]], [[42, 68], [50, 84]]],
+      legs: [[[66, 112], [92, 108]], [[72, 56], [94, 68]]],
+      prop: GROUND(4, 98, 116),
+    }),
+  ]),
+
+  // C152 - 2-frame flip book, seen from the front: the same side plank on the
+  // forearm with BOTH knees down, the top arm straight up, then swept over the
+  // head in a long curve (Rib Cage Expansion).
+  ribCageExpansionFlow: animatedFigure([
+    stick({
+      head: [20, 62], headR: 7, neck: [29, 72], hip: [54, 92],
+      arms: [[[27, 112], [10, 112]], [[31, 48], [32, 24]]],
+      legs: [[[68, 112], [94, 106]], [[70, 106], [92, 98]]],
+      prop: GROUND(4, 98, 116),
+    }),
+    stick({
+      head: [20, 66], headR: 7, neck: [30, 72], hip: [54, 86],
+      arms: [[[27, 112], [10, 112]], [[24, 46], [4, 48]]],
+      legs: [[[68, 112], [94, 106]], [[70, 106], [92, 98]]],
+      prop: GROUND(4, 98, 116),
+    }),
+  ]),
+
+  // C153 - 2-frame flip book, side view facing right: a half-kneeling lunge
+  // with the hips pressed forward and the hands on the front knee, then rocked
+  // back over the rear heel with the front leg straight, toes up, and the chest
+  // folded over it (Kneeling Rock-Back). The back knee and foot never
+  // move.
+  kneelingRockBackFlow: animatedFigure([
+    stick({
+      head: [50, 40], headR: 7, neck: [49, 52], hip: [46, 94],
+      arms: [[[60, 74], [72, 90]]],
+      legs: [[[34, 122], [10, 122]], [[74, 92], [76, 122]]],
+      prop: GROUND(4, 98, 126),
+    }),
+    stick({
+      head: [57, 70], headR: 7, neck: [47, 76], hip: [26, 102],
+      arms: [[[55, 98], [62, 121]]],
+      legs: [[[34, 122], [10, 122]], [[58, 112], [89, 121]]],
+      prop: GROUND(4, 98, 126),
+      extra: BONE(89, 121, 93, 111, W.foot[0], W.foot[1]),
+    }),
+  ]),
+
   // C118 - 2-frame flip book, side view: standing tall, then sat back and down
   // until the thighs are level with the floor, arms reaching forward to
   // balance (Bodyweight Squat). The plain squat every other squat here is a
