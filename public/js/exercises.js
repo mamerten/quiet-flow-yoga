@@ -1062,6 +1062,7 @@ window.EXERCISES = [
   },
   {
     id: 'a-skips',
+    group: 'high-knee-drills',
     name: 'A-Skips',
     figure: 'aSkipFlow',
     surface: 'standing',
@@ -1200,6 +1201,7 @@ window.EXERCISES = [
   },
   {
     id: 'high-knees',
+    group: 'high-knee-drills',
     name: 'High Knees',
     figure: 'highKneesFlow',
     surface: 'standing',
