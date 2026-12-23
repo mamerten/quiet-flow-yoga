@@ -73,7 +73,7 @@ const SUBSECTIONS = {
       'w-slide', 'l-pull', 't-raise', 'y-raise', 'front-arm-circles', 'standing-torso-twist',
       'calf-raises', 'single-leg-balance', 'standing-lateral-leg-raise', 'touch-the-potato',
       'standing-quad-stretch',
-      'wall-ankle-stretch', 'standing-hip-opener', 'open-the-gate', 'a-skips', 'single-leg-hops', 'high-knees', 'jumping-jacks',
+      'wall-ankle-stretch', 'standing-hip-opener', 'open-the-gate', 'standing-butterfly-stretch', 'a-skips', 'single-leg-hops', 'high-knees', 'jumping-jacks',
     ]],
     ['Squatting', [
       'bodyweight-squat', 'deep-squat-hold', 'toe-squat-hold', 'squatting-heel-raise',
@@ -154,7 +154,7 @@ function figureCell(e) {
 
 const GROUP_NAMES = {
   kicks: 'kicks', punches: 'punches', 'ninety-ninety': '90/90s', 'leg-raises': 'leg raises and sweeps', 'push-ups': 'push-ups', 'ankle-stretches': 'ankle stretches',
-  squats: 'squats', slides: 'slides', 'ankle-lifts': 'ankle lifts', 'hand-side-planks': 'side planks on the hand', 'gate-openers': 'gate openers', 'high-knee-drills': 'high-knee drills',
+  squats: 'squats', slides: 'slides', 'ankle-lifts': 'ankle lifts', 'hand-side-planks': 'side planks on the hand', 'gate-openers': 'gate openers', butterflies: 'butterflies', 'high-knee-drills': 'high-knee drills',
 };
 // An exercise's `group` is one name or a list of names (a move can be in two).
 const groupsOf = (e) => (e.group ? [].concat(e.group) : []);
@@ -236,7 +236,7 @@ for (const key of GROUP_ORDER) {
 const RULE_ORDER = [
   'push-ups', 'squats', 'kicks', 'punches', 'ninety-ninety', 'leg-raises',
   'ankle-stretches', 'ankle-lifts', 'slides', 'hand-side-planks', 'gate-openers',
-  'high-knee-drills',
+  'high-knee-drills', 'butterflies',
 ];
 const groupLimit = (g) => (window.GROUP_LIMITS || {})[g] || 1;
 const usedGroups = [...new Set(exercises.flatMap(groupsOf))];

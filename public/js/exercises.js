@@ -526,6 +526,7 @@ window.EXERCISES = [
     name: 'Butterfly Rock',
     figure: 'butterflySit',
     surface: 'ground',
+    group: 'butterflies',
     cue: 'Sit with the soles of your feet together, knees out. Gently rock side to side with a steady, easy breath.',
   },
   {
@@ -1249,6 +1250,15 @@ window.EXERCISES = [
     figure: 'kneelingRockBackFlow',
     surface: 'ground',
     cue: 'Kneel with one foot forward and press your hips ahead to stretch the back hip. Then rock back toward your rear heel, straightening the front leg, toes up, and fold over it. Rock slowly between the two. Switch legs halfway through.',
+  },
+  {
+    id: 'standing-butterfly-stretch',
+    name: 'Standing Butterfly Stretch',
+    figure: 'standingButterflyFlow',
+    surface: 'standing',
+    needsWall: true,
+    group: 'butterflies',
+    cue: 'Hold a wall or something sturdy with one hand. Lift your other leg on its own until the thigh points straight ahead, knee bent 90 degrees, then swing it open to the side. Use your free hand to press the inside of that knee open further, stretching your inner thigh. Switch sides halfway through.',
   },
 ];
 

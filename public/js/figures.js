@@ -1277,6 +1277,32 @@ window.FIGURES = {
     }),
   ]),
 
+  // C154 - 3-frame flip book, front view, one hand on a wall: the free leg
+  // lifted with the thigh pointing straight ahead and the shin hanging, then
+  // swung open to the side, then the free hand on the inside of that knee
+  // pressing it further open (Standing Butterfly Stretch). The hand stays off
+  // the leg until the last frame, since the leg lifts on its own.
+  standingButterflyFlow: animatedFigure([
+    stick({
+      ...STAND_FRONT,
+      arms: [[[22, 46], [9, 46]], [[72, 54], [68, 76]]],
+      legs: [[[47, 106], [45, 133]], [[58, 82], [59, 110]]],
+      prop: PROP('M6 14 V133') + GROUND(6, 94, 133),
+    }),
+    stick({
+      ...STAND_FRONT,
+      arms: [[[22, 46], [9, 46]], [[72, 54], [68, 76]]],
+      legs: [[[47, 106], [45, 133]], [[78, 84], [66, 104]]],
+      prop: PROP('M6 14 V133') + GROUND(6, 94, 133),
+    }),
+    stick({
+      ...STAND_FRONT,
+      arms: [[[22, 46], [9, 46]], [[72, 56], [80, 76]]],
+      legs: [[[47, 106], [45, 133]], [[90, 74], [72, 90]]],
+      prop: PROP('M6 14 V133') + GROUND(6, 94, 133),
+    }),
+  ]),
+
   // C118 - 2-frame flip book, side view: standing tall, then sat back and down
   // until the thighs are level with the floor, arms reaching forward to
   // balance (Bodyweight Squat). The plain squat every other squat here is a
