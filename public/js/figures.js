@@ -1303,6 +1303,43 @@ window.FIGURES = {
     }),
   ]),
 
+  // C155 - 2-frame flip book, front view on the shared Z_SIT legs: sitting in
+  // the 90/90 with the hands down, then the BACK leg (knee and foot together)
+  // lifted off the floor while the front leg stays put (90/90 Back Leg Lift).
+  ninetyNinetyBackLegLiftFlow: animatedFigure([
+    stick({
+      head: [58, 51], neck: [56, 62], shoulders: [[46, 66], [66, 66]], hip: Z_SIT_HIP_L,
+      arms: [[[40, 86], [38, 114]], [[72, 90], [78, 114]]],
+      legs: Z_SIT_LEGS_L,
+      prop: Z_SIT_FLOOR,
+    }),
+    stick({
+      head: [58, 51], neck: [56, 62], shoulders: [[46, 66], [66, 66]], hip: Z_SIT_HIP_L,
+      arms: [[[40, 86], [38, 114]], [[72, 90], [78, 114]]],
+      legs: [Z_SIT_LEGS_L[0], [[16, 91], [24, 83]]],
+      prop: Z_SIT_FLOOR,
+    }),
+  ]),
+
+  // C156 - 2-frame flip book, front view: sitting tall with straight legs
+  // spread wide, then folded forward toward the floor with the hands walked
+  // out in front (Seated Straddle Fold). The fold comes toward the viewer, so
+  // the torso shortens and the head drops between the legs.
+  seatedStraddleFoldFlow: animatedFigure([
+    stick({
+      head: [50, 45], neck: [50, 57], shoulders: [[39, 61], [61, 61]], hip: [50, 100],
+      arms: [[[36, 82], [43, 104]], [[64, 82], [57, 104]]],
+      legs: [[[27, 111], [6, 123]], [[73, 111], [94, 123]]],
+      prop: GROUND(4, 96, 128),
+    }),
+    stick({
+      head: [50, 106], neck: [50, 90], shoulders: [[35, 93], [65, 93]], hip: [50, 100],
+      arms: [[[28, 108], [38, 125]], [[72, 108], [62, 125]]],
+      legs: [[[27, 111], [6, 123]], [[73, 111], [94, 123]]],
+      prop: GROUND(4, 96, 128),
+    }),
+  ]),
+
   // C118 - 2-frame flip book, side view: standing tall, then sat back and down
   // until the thighs are level with the floor, arms reaching forward to
   // balance (Bodyweight Squat). The plain squat every other squat here is a

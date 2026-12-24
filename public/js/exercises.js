@@ -1260,6 +1260,21 @@ window.EXERCISES = [
     group: 'butterflies',
     cue: 'Hold a wall or something sturdy with one hand. Lift your other leg on its own until the thigh points straight ahead, knee bent 90 degrees, then swing it open to the side. Use your free hand to press the inside of that knee open further, stretching your inner thigh. Switch sides halfway through.',
   },
+  {
+    id: 'ninety-ninety-back-leg-lift',
+    name: '90/90 Back Leg Lift',
+    figure: 'ninetyNinetyBackLegLiftFlow',
+    surface: 'ground',
+    group: 'ninety-ninety',
+    cue: 'Sit in a 90/90, one shin across the floor in front and the other leg bent out behind you, hands down for support. Keeping your chest tall, lift the back knee and foot just off the floor, then lower them. Repeat for small, controlled lifts. Switch sides halfway through.',
+  },
+  {
+    id: 'seated-straddle-fold',
+    name: 'Seated Straddle Fold',
+    figure: 'seatedStraddleFoldFlow',
+    surface: 'ground',
+    cue: 'Sit tall with your legs straight and spread as wide as you comfortably can, toes pointing up. Hinge forward from your hips, walking your hands out in front of you and bringing your chest down toward the floor. Hold the stretch and breathe, keeping your back long.',
+  },
 ];
 
 // How many exercises of a group one run may deal. A group not listed here is

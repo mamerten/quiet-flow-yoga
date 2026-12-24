@@ -94,9 +94,9 @@ const SUBSECTIONS = {
   // The three ways you meet the mat, in the user's own words for them.
   ground: [
     ['Indian style', [
-      'sit-to-stand', 'butterfly-rock', 'seated-scapular-slides', 'seated-toe-touch', 'butt-walk',
+      'sit-to-stand', 'butterfly-rock', 'seated-scapular-slides', 'seated-toe-touch', 'seated-straddle-fold', 'butt-walk',
       'ninety-ninety-switch', 'ninety-ninety-overhead', 'ninety-ninety-hip-lift',
-      'ninety-ninety-rotate-fold',
+      'ninety-ninety-rotate-fold', 'ninety-ninety-back-leg-lift',
     ]],
     ['Chest down', [
       // planks and push-ups
