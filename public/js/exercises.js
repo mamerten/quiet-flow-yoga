@@ -1275,6 +1275,13 @@ window.EXERCISES = [
     surface: 'ground',
     cue: 'Sit tall with your legs straight and spread as wide as you comfortably can, toes pointing up. Hinge forward from your hips, walking your hands out in front of you and bringing your chest down toward the floor. Hold the stretch and breathe, keeping your back long.',
   },
+  {
+    id: 'forearm-beast-kick-through',
+    name: 'Forearm Kick-Through',
+    figure: 'forearmBeastKickThroughFlow',
+    surface: 'ground',
+    cue: 'Start in a beast on your forearms instead of your hands, knees hovering just off the floor. Lift one arm and the opposite foot, rotate your hips, and kick that leg through underneath you, staying up on the other forearm. Return to the beast and alternate sides.',
+  },
 ];
 
 // How many exercises of a group one run may deal. A group not listed here is

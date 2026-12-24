@@ -1340,6 +1340,30 @@ window.FIGURES = {
     }),
   ]),
 
+  // C157 - 3-frame flip book, side view: the beast kick-through done on the
+  // forearms (Forearm Kick-Through). Same three beats as
+  // kickThroughBeastFlow, with the shoulders dropped so the forearm lies flat.
+  forearmBeastKickThroughFlow: animatedFigure([
+    stick({
+      head: [19, 86], headR: 7, neck: [29, 92], hip: [62, 76],
+      arms: [[[30, 116], [10, 118]], [[35, 116], [15, 118]]],
+      legs: [[[74, 101], [82, 118]], [[68, 102], [73, 118]]],
+      prop: KT_FLOOR,
+    }),
+    stick({
+      head: [19, 88], headR: 7, neck: [29, 94], hip: [60, 88],
+      arms: [[[30, 116], [10, 118]], [[42, 108], [48, 92]]],
+      legs: [[[76, 109], [91, 118]], [[68, 112], [49, 114]]],
+      prop: KT_FLOOR,
+    }),
+    stick({
+      head: [27, 79], headR: 7, neck: [27, 91], hip: [50, 106],
+      arms: [[[25, 116], [6, 118]], [[40, 100], [46, 84]]],
+      legs: [[[72, 94], [80, 118]], [[74, 104], [96, 102]]],
+      prop: KT_FLOOR,
+    }),
+  ]),
+
   // C118 - 2-frame flip book, side view: standing tall, then sat back and down
   // until the thighs are level with the floor, arms reaching forward to
   // balance (Bodyweight Squat). The plain squat every other squat here is a
