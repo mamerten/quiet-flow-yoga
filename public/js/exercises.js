@@ -604,6 +604,7 @@ window.EXERCISES = [
   },
   {
     id: 'kick-through-from-beast',
+    group: 'beast-kick-throughs',
     name: 'Kick-Through from Beast',
     figure: 'kickThroughBeastFlow',
     surface: 'ground',
@@ -1277,6 +1278,7 @@ window.EXERCISES = [
   },
   {
     id: 'forearm-beast-kick-through',
+    group: 'beast-kick-throughs',
     name: 'Forearm Kick-Through',
     figure: 'forearmBeastKickThroughFlow',
     surface: 'ground',
