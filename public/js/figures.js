@@ -1371,50 +1371,51 @@ window.FIGURES = {
     }),
   ]),
 
-  // C158 - 4-frame flip book, side view: lying flat with the arms reaching up,
-  // sat up with the legs folded in, tall on both knees, then standing - the
-  // whole way up without a hand on the floor (No-Hands Get-Up).
+  // C158 - 4-frame flip book: lying flat (side view, so it reads as lying),
+  // then from the front sitting in a 90/90, up on both knees, and standing,
+  // hands held up the whole way (90/90 Get-Up).
   noHandsGetUpFlow: animatedFigure([
     stick({
-      head: [12, 121], headR: 7, neck: [22, 123], hip: [56, 125],
-      arms: [[[30, 108], [40, 96]]],
-      legs: [[[76, 125], [95, 127]]],
-      prop: GROUND(4, 98, 131),
+      head: [13, 119], headR: 7, neck: [23, 121], hip: [58, 123],
+      arms: [[[32, 107], [42, 95]]],
+      legs: [[[77, 123], [95, 125]]],
+      prop: GROUND(4, 98, 129),
     }),
     stick({
-      head: [45, 70], headR: 7, neck: [43, 81], hip: [40, 121],
-      arms: [[[60, 87], [78, 86]]],
-      legs: [[[70, 110], [52, 127]], [[66, 124], [34, 127]]],
-      prop: GROUND(4, 98, 131),
+      head: [54, 51], neck: [54, 62], shoulders: [[44, 66], [64, 66]], hip: Z_SIT_HIP_L,
+      arms: [[[34, 80], [42, 66]], [[74, 80], [68, 66]]],
+      legs: Z_SIT_LEGS_L,
+      prop: GROUND(4, 98, 129),
     }),
     stick({
-      head: [50, 44], headR: 7, neck: [50, 55], hip: [50, 96],
-      arms: [[[62, 70], [72, 60]]],
-      legs: [[[53, 127], [28, 127]]],
-      prop: GROUND(4, 98, 131),
+      head: [50, 36], neck: [50, 47], shoulders: [[38, 52], [62, 52]], hip: [50, 94],
+      arms: [[[27, 68], [31, 50]], [[73, 68], [69, 50]]],
+      legs: [[[43, 123], [30, 114]], [[57, 123], [70, 114]]],
+      prop: GROUND(4, 98, 129),
     }),
     stick({
-      head: [50, 20], headR: 7, neck: [50, 31], hip: [50, 79],
-      arms: [[[60, 48], [70, 40]]],
-      legs: [[[53, 105], [54, 130]], [[48, 105], [45, 130]]],
-      prop: GROUND(4, 98, 131),
+      head: [50, 14], neck: [50, 25], shoulders: [[38, 30], [62, 30]], hip: [50, 76],
+      arms: [[[27, 46], [31, 28]], [[73, 46], [69, 28]]],
+      legs: [[[45, 101], [43, 127]], [[55, 101], [57, 127]]],
+      prop: GROUND(4, 98, 129),
     }),
   ]),
 
-  // C159 - 4-frame flip book, side view: standing on one foot, down onto one
-  // hand, lying back with the free leg still off the floor, and back up through
-  // the same hand (One-Hand Get-Up).
+  // C159 - 4-frame flip book, side view facing right: standing on one foot,
+  // down onto one hand planted IN FRONT with the other foot held off the floor
+  // behind, lying back, and up again through the same hand and foot
+  // (One-Hand, One-Foot Get-Up).
   oneHandGetUpFlow: animatedFigure([
     stick({
-      head: [42, 20], headR: 7, neck: [42, 31], hip: [42, 79],
-      arms: [[[54, 49], [66, 56]]],
-      legs: [[[43, 105], [42, 130]], [[64, 86], [80, 104]]],
+      head: [48, 20], headR: 7, neck: [46, 31], hip: [42, 79],
+      arms: [[[60, 46], [72, 54]]],
+      legs: [[[45, 105], [46, 130]], [[34, 102], [18, 112]]],
       prop: GROUND(4, 98, 131),
     }),
     stick({
-      head: [42, 58], headR: 7, neck: [36, 68], hip: [40, 108],
-      arms: [[[24, 98], [14, 128]], [[54, 74], [70, 70]]],
-      legs: [[[62, 102], [52, 130]], [[68, 110], [94, 106]]],
+      head: [70, 72], headR: 7, neck: [61, 80], hip: [34, 104],
+      arms: [[[74, 104], [82, 128]], [[46, 68], [32, 60]]],
+      legs: [[[62, 108], [50, 130]], [[40, 122], [16, 114]]],
       prop: GROUND(4, 98, 131),
     }),
     stick({
@@ -1424,16 +1425,16 @@ window.FIGURES = {
       prop: GROUND(4, 98, 131),
     }),
     stick({
-      head: [42, 58], headR: 7, neck: [36, 68], hip: [40, 108],
-      arms: [[[24, 98], [14, 128]], [[54, 74], [70, 70]]],
-      legs: [[[62, 102], [52, 130]], [[68, 110], [94, 106]]],
+      head: [70, 72], headR: 7, neck: [61, 80], hip: [34, 104],
+      arms: [[[74, 104], [82, 128]], [[46, 68], [32, 60]]],
+      legs: [[[62, 108], [50, 130]], [[40, 122], [16, 114]]],
       prop: GROUND(4, 98, 131),
     }),
   ]),
 
   // C160 - 3-frame flip book, side view on the crab: hips up on both hands,
   // then one hand brought across the chest, then stretched long past the
-  // planted hand as the torso turns after it (Crab Side Reach).
+  // planted hand as the torso turns after it (Crab Twist Side Reach).
   crabSideReachFlow: animatedFigure([
     stick({
       head: [22, 68], headR: 7, neck: [30, 78], hip: [62, 82],

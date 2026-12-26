@@ -1290,15 +1290,15 @@ window.EXERCISES = [
   {
     id: 'no-hands-get-up',
     group: 'get-ups',
-    name: 'No-Hands Get-Up',
+    name: '90/90 Get-Up',
     figure: 'noHandsGetUpFlow',
     surface: 'ground',
-    cue: 'From standing, sit down and lie back until your head touches the floor. Swing up to sitting and fold your legs into a 90/90, roll up onto both knees, then step one foot forward and stand. Never touch the floor with your hands.',
+    cue: 'From standing, sit down and lie back until your head touches the floor. Swing up to sitting and drop both knees to one side into a 90/90. Drive your hips up onto both knees, step one foot forward and stand. No hands at any point. Alternate sides.',
   },
   {
     id: 'one-hand-foot-get-up',
     group: 'get-ups',
-    name: 'One-Hand Get-Up',
+    name: 'One-Hand, One-Foot Get-Up',
     figure: 'oneHandGetUpFlow',
     surface: 'ground',
     cue: 'Stand on one foot. Put one hand on the floor, lower yourself to sit, and lie back until your head touches. Rock up and stand again using only that hand and foot, keeping the other foot off the floor. Switch sides each time.',
@@ -1306,7 +1306,7 @@ window.EXERCISES = [
   {
     id: 'crab-side-reach',
     group: 'crab-reaches',
-    name: 'Crab Side Reach',
+    name: 'Crab Twist Side Reach',
     figure: 'crabSideReachFlow',
     surface: 'ground',
     cue: 'Get into a crab with your hips up. Lift one hand, turn your chest toward the other one, and reach across and out to the side as far as you can, letting your whole torso rotate. Return to the crab and reach with the other hand.',
