@@ -255,6 +255,7 @@ window.EXERCISES = [
   // --- Ground / mat ---
   {
     id: 'sit-to-stand',
+    group: 'get-ups',
     name: 'Cross-Legged Stand-Up',
     figure: 'sitToStand',
     surface: 'ground',
@@ -1046,6 +1047,7 @@ window.EXERCISES = [
   },
   {
     id: 'crab-reach',
+    group: 'crab-reaches',
     name: 'Crab Reach',
     figure: 'crabReachFlow',
     surface: 'ground',
@@ -1055,6 +1057,7 @@ window.EXERCISES = [
   },
   {
     id: 'crab-to-twist',
+    group: 'crab-reaches',
     name: 'Crab to Twist',
     figure: 'crabTwistFlow',
     surface: 'ground',
@@ -1286,6 +1289,7 @@ window.EXERCISES = [
   },
   {
     id: 'no-hands-get-up',
+    group: 'get-ups',
     name: 'No-Hands Get-Up',
     figure: 'noHandsGetUpFlow',
     surface: 'ground',
@@ -1293,6 +1297,7 @@ window.EXERCISES = [
   },
   {
     id: 'one-hand-foot-get-up',
+    group: 'get-ups',
     name: 'One-Hand Get-Up',
     figure: 'oneHandGetUpFlow',
     surface: 'ground',
@@ -1300,6 +1305,7 @@ window.EXERCISES = [
   },
   {
     id: 'crab-side-reach',
+    group: 'crab-reaches',
     name: 'Crab Side Reach',
     figure: 'crabSideReachFlow',
     surface: 'ground',
