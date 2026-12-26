@@ -255,11 +255,11 @@ window.EXERCISES = [
   // --- Ground / mat ---
   {
     id: 'sit-to-stand',
-    name: 'Sit-to-Stand, No Hands',
+    name: 'Cross-Legged Stand-Up',
     figure: 'sitToStand',
     surface: 'ground',
     difficulty: 'H',
-    cue: 'From sitting on the floor, cross your arms over your chest and stand straight up — no hands, no rocking. Sit back down with the same control.',
+    cue: 'Sit cross-legged with your arms crossed over your chest. Lean forward and stand straight up with no hands and no rocking. Lower back down to sitting cross-legged with the same control.',
   },
   {
     id: 'plank-hold',
@@ -1283,6 +1283,27 @@ window.EXERCISES = [
     figure: 'forearmBeastKickThroughFlow',
     surface: 'ground',
     cue: 'Start in a beast on your forearms instead of your hands, knees hovering just off the floor. Lift one arm and the opposite foot, rotate your hips, and kick that leg through underneath you, staying up on the other forearm. Return to the beast and alternate sides.',
+  },
+  {
+    id: 'no-hands-get-up',
+    name: 'No-Hands Get-Up',
+    figure: 'noHandsGetUpFlow',
+    surface: 'ground',
+    cue: 'From standing, sit down and lie back until your head touches the floor. Swing up to sitting and fold your legs into a 90/90, roll up onto both knees, then step one foot forward and stand. Never touch the floor with your hands.',
+  },
+  {
+    id: 'one-hand-foot-get-up',
+    name: 'One-Hand Get-Up',
+    figure: 'oneHandGetUpFlow',
+    surface: 'ground',
+    cue: 'Stand on one foot. Put one hand on the floor, lower yourself to sit, and lie back until your head touches. Rock up and stand again using only that hand and foot, keeping the other foot off the floor. Switch sides each time.',
+  },
+  {
+    id: 'crab-side-reach',
+    name: 'Crab Side Reach',
+    figure: 'crabSideReachFlow',
+    surface: 'ground',
+    cue: 'Get into a crab with your hips up. Lift one hand, turn your chest toward the other one, and reach across and out to the side as far as you can, letting your whole torso rotate. Return to the crab and reach with the other hand.',
   },
 ];
 

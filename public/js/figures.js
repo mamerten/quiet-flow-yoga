@@ -627,16 +627,23 @@ window.FIGURES = {
 
   // --- Ground / mat ---
 
-  // C14 — side view, seated on the floor with the knees up and the arms
-  // folded across the chest, deliberately nowhere near the ground — the
-  // starting position for standing up without using your hands
-  // (Sit-to-Stand, No Hands).
-  sitToStand: svg(stick({
-    head: [44, 62], headR: 7, neck: [40, 72], hip: [34, 124],
-    arms: [[[54, 84], [34, 90]]],
-    legs: [[[68, 90], [74, 130]]],
-    prop: GROUND(8, 92, 131),
-  })),
+  // C14 - 2-frame flip book, front view: sitting cross-legged with the arms
+  // folded, then standing straight up with the legs still crossed, hands never
+  // near the floor (Cross-Legged Stand-Up).
+  sitToStand: animatedFigure([
+    stick({
+      head: [50, 70], neck: [50, 81], shoulders: [[38, 85], [62, 85]], hip: [50, 118],
+      arms: [[[35, 101], [58, 99]], [[65, 101], [42, 104]]],
+      legs: [[[21, 122], [62, 130]], [[79, 122], [38, 130]]],
+      prop: GROUND(8, 92, 133),
+    }),
+    stick({
+      ...STAND_FRONT,
+      arms: [[[34, 52], [58, 50]], [[66, 52], [42, 55]]],
+      legs: [[[52, 106], [59, 133]], [[48, 106], [41, 133]]],
+      prop: GROUND(8, 92, 133),
+    }),
+  ]),
 
   // C15 — side view, one straight diagonal from head to heels held up by a
   // vertical support arm, hand and foot both on the floor line (Plank
@@ -1321,22 +1328,22 @@ window.FIGURES = {
     }),
   ]),
 
-  // C156 - 2-frame flip book, front view: sitting tall with straight legs
-  // spread wide, then folded forward toward the floor with the hands walked
-  // out in front (Seated Straddle Fold). The fold comes toward the viewer, so
-  // the torso shortens and the head drops between the legs.
+  // C156 - 2-frame flip book, seen from directly overhead on the mat: sitting
+  // with straight legs spread wide, then folded forward between them with the
+  // arms walked out in front (Seated Straddle Fold). A front view of this read
+  // as someone standing with the legs apart, which is why it is drawn from above.
   seatedStraddleFoldFlow: animatedFigure([
     stick({
-      head: [50, 45], neck: [50, 57], shoulders: [[39, 61], [61, 61]], hip: [50, 100],
-      arms: [[[36, 82], [43, 104]], [[64, 82], [57, 104]]],
-      legs: [[[27, 111], [6, 123]], [[73, 111], [94, 123]]],
-      prop: GROUND(4, 96, 128),
+      head: [50, 96], headR: 10, neck: [50, 96], shoulders: [[33, 96], [67, 96]], hip: [50, 96],
+      arms: [[[24, 107], [21, 123]], [[76, 107], [79, 123]]],
+      legs: [[[33, 68], [19, 39]], [[67, 68], [81, 39]]],
+      prop: MAT,
     }),
     stick({
-      head: [50, 106], neck: [50, 90], shoulders: [[35, 93], [65, 93]], hip: [50, 100],
-      arms: [[[28, 108], [38, 125]], [[72, 108], [62, 125]]],
-      legs: [[[27, 111], [6, 123]], [[73, 111], [94, 123]]],
-      prop: GROUND(4, 96, 128),
+      head: [50, 45], headR: 9, neck: [50, 58], shoulders: [[37, 62], [63, 62]], hip: [50, 96],
+      arms: [[[36, 40], [42, 20]], [[64, 40], [58, 20]]],
+      legs: [[[33, 68], [19, 39]], [[67, 68], [81, 39]]],
+      prop: MAT,
     }),
   ]),
 
@@ -1361,6 +1368,90 @@ window.FIGURES = {
       arms: [[[25, 116], [6, 118]], [[40, 100], [46, 84]]],
       legs: [[[72, 94], [80, 118]], [[74, 104], [96, 102]]],
       prop: KT_FLOOR,
+    }),
+  ]),
+
+  // C158 - 4-frame flip book, side view: lying flat with the arms reaching up,
+  // sat up with the legs folded in, tall on both knees, then standing - the
+  // whole way up without a hand on the floor (No-Hands Get-Up).
+  noHandsGetUpFlow: animatedFigure([
+    stick({
+      head: [12, 121], headR: 7, neck: [22, 123], hip: [56, 125],
+      arms: [[[30, 108], [40, 96]]],
+      legs: [[[76, 125], [95, 127]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [45, 70], headR: 7, neck: [43, 81], hip: [40, 121],
+      arms: [[[60, 87], [78, 86]]],
+      legs: [[[70, 110], [52, 127]], [[66, 124], [34, 127]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [50, 44], headR: 7, neck: [50, 55], hip: [50, 96],
+      arms: [[[62, 70], [72, 60]]],
+      legs: [[[53, 127], [28, 127]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [50, 20], headR: 7, neck: [50, 31], hip: [50, 79],
+      arms: [[[60, 48], [70, 40]]],
+      legs: [[[53, 105], [54, 130]], [[48, 105], [45, 130]]],
+      prop: GROUND(4, 98, 131),
+    }),
+  ]),
+
+  // C159 - 4-frame flip book, side view: standing on one foot, down onto one
+  // hand, lying back with the free leg still off the floor, and back up through
+  // the same hand (One-Hand Get-Up).
+  oneHandGetUpFlow: animatedFigure([
+    stick({
+      head: [42, 20], headR: 7, neck: [42, 31], hip: [42, 79],
+      arms: [[[54, 49], [66, 56]]],
+      legs: [[[43, 105], [42, 130]], [[64, 86], [80, 104]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [42, 58], headR: 7, neck: [36, 68], hip: [40, 108],
+      arms: [[[24, 98], [14, 128]], [[54, 74], [70, 70]]],
+      legs: [[[62, 102], [52, 130]], [[68, 110], [94, 106]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [12, 121], headR: 7, neck: [22, 123], hip: [56, 125],
+      arms: [[[30, 108], [42, 98]]],
+      legs: [[[68, 106], [64, 129]], [[76, 114], [95, 104]]],
+      prop: GROUND(4, 98, 131),
+    }),
+    stick({
+      head: [42, 58], headR: 7, neck: [36, 68], hip: [40, 108],
+      arms: [[[24, 98], [14, 128]], [[54, 74], [70, 70]]],
+      legs: [[[62, 102], [52, 130]], [[68, 110], [94, 106]]],
+      prop: GROUND(4, 98, 131),
+    }),
+  ]),
+
+  // C160 - 3-frame flip book, side view on the crab: hips up on both hands,
+  // then one hand brought across the chest, then stretched long past the
+  // planted hand as the torso turns after it (Crab Side Reach).
+  crabSideReachFlow: animatedFigure([
+    stick({
+      head: [22, 68], headR: 7, neck: [30, 78], hip: [62, 82],
+      arms: [[[26, 100], [24, 122]], [[34, 100], [32, 122]]],
+      legs: [[[86, 84], [88, 122]], [[81, 86], [79, 122]]],
+      prop: GROUND(2, 98, 124),
+    }),
+    stick({
+      head: [28, 66], headR: 7, neck: [34, 77], hip: [62, 80],
+      arms: [[[30, 100], [29, 122]], [[48, 92], [28, 94]]],
+      legs: [[[86, 82], [88, 122]], [[81, 84], [79, 122]]],
+      prop: GROUND(2, 98, 124),
+    }),
+    stick({
+      head: [30, 68], headR: 7, neck: [36, 79], hip: [62, 80],
+      arms: [[[32, 100], [31, 122]], [[18, 80], [3, 74]]],
+      legs: [[[86, 82], [88, 122]], [[81, 84], [79, 122]]],
+      prop: GROUND(2, 98, 124),
     }),
   ]),
 

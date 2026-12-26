@@ -94,7 +94,7 @@ const SUBSECTIONS = {
   // The three ways you meet the mat, in the user's own words for them.
   ground: [
     ['Indian style', [
-      'sit-to-stand', 'butterfly-rock', 'seated-scapular-slides', 'seated-toe-touch', 'seated-straddle-fold', 'butt-walk',
+      'sit-to-stand', 'no-hands-get-up', 'one-hand-foot-get-up', 'butterfly-rock', 'seated-scapular-slides', 'seated-toe-touch', 'seated-straddle-fold', 'butt-walk',
       'ninety-ninety-switch', 'ninety-ninety-overhead', 'ninety-ninety-hip-lift',
       'ninety-ninety-rotate-fold', 'ninety-ninety-back-leg-lift',
     ]],
@@ -120,7 +120,7 @@ const SUBSECTIONS = {
     ]],
     ['Chest up', [
       // crab
-      'crab-hold', 'crab-hold-leg-lift', 'bear-to-crab', 'crab-lift', 'crab-toe-touch', 'crab-leg-lift-knee-touch', 'crab-reach', 'crab-to-twist',
+      'crab-hold', 'crab-hold-leg-lift', 'bear-to-crab', 'crab-lift', 'crab-toe-touch', 'crab-leg-lift-knee-touch', 'crab-reach', 'crab-side-reach', 'crab-to-twist',
       'reverse-plank',
       // on the back
       'glute-bridge', 'single-leg-glute-bridge', 'dead-bug', 'hollow-body-hold',
