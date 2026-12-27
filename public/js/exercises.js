@@ -385,7 +385,7 @@ window.EXERCISES = [
     name: 'Bear to Crab',
     figure: 'bearToCrabFlow',
     surface: 'ground',
-    cue: 'Start in a bear, on hands and feet with your knees hovering just off the floor. Lift one hand and turn through onto your back into a crab with your hips up, then turn back into the bear. Alternate the direction you turn each time.',
+    cue: 'Start in a bear, knees hovering. Lift your left hand and right foot, always opposite, and pivot on the other two to turn over into a crab. Those two stay planted, so you barely travel. Lift the same pair to turn back, then repeat with your right hand and left foot.',
   },
   {
     id: 'pike-push-up',
