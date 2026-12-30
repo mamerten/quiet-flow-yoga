@@ -1,4 +1,4 @@
-# Quiet Flow — Yoga & Calisthenics Timer
+# Quiet Flow — Yoga & Calisthenics Timer - Rev 0 (12/30/26)
 
 Guided practice web app (Apple Fitness-style time-based workouts), two modes: instructor-led
 Yoga and self-paced Calisthenics. Full details live in [README.md](README.md); this file is
@@ -34,7 +34,7 @@ wrangler.toml                    Cloudflare Pages config (build output = public/
 npx serve public        # local static server
 npm run dev              # via Wrangler, matches production
 npm run deploy            # manual deploy (needs `wrangler login` once)
-python tools/generate-voice.py   # regenerate narration audio after editing poses.js
+python tools/generate-voice.py   # render missing narration after any name or cue change
 npm run reference                # rebuild docs/exercise-reference.html after editing exercises/figures
 ```
 
@@ -47,8 +47,38 @@ checks, generated-workout invariants, audio playback checks).
 Cloudflare Pages, auto-deploys on push to `main` (connected GitHub repo, same setup as the
 ADAMS Searcher project). Live at quiet-flow-yoga.matmerten.com and quiet-flow-yoga.pages.dev.
 
-**Service worker caching**: bump `SHELL_CACHE` in `public/sw.js` whenever a cached file changes,
-or returning visitors keep serving a stale version.
+**Service worker caching**: bump `SHELL_CACHE` in `public/sw.js` whenever a cached file changes.
+Code and JSON are fetched network-first, so an online visitor gets a deploy on the next load; the
+bump refreshes the offline copy and precaches new narration clips.
+
+## Narration
+
+**Render it locally, in the same commit as the text change.** After changing any exercise or
+pose `name` or `cue`:
+
+1. `git fetch` and fast-forward (other sessions push here).
+2. `python tools/generate-voice.py` renders only the missing clips (about 90 seconds for a
+   handful) and prunes unused ones. The voice models are already in `tools/.voices/` (gitignored).
+3. Bump `SHELL_CACHE` in `public/sw.js`.
+4. Commit `public/audio/` and `public/sw.js` with the change, then push.
+
+The `Render narration` GitHub workflow (`.github/workflows/narration.yml`) still starts on every
+push that changes `exercises.js` or `poses.js`. It is now only the fallback, for pushes that
+arrive without audio (cloud sessions, other machines): it renders the missing clips, bumps
+`SHELL_CACHE` and commits to `main`, so pull afterwards. When the clips are already committed it
+has nothing to do, so a stuck run doesn't matter.
+
+Known trouble:
+
+- **GitHub can leave that job queued with no machine assigned.** On 12/30/26 one sat for an hour
+  while GitHub's status page showed everything operational, and newer runs queued too. Render
+  locally instead of waiting. `gh` is installed and signed in (`gh run list`,
+  `gh run cancel <id>`); cancel a stuck run so it can't start later against your pushed clips.
+- **Local Piper was blocked from 11/11/26** by Windows Smart App Control (`espeakbridge.pyd`,
+  "Application Control policy has blocked this file", surfacing as `wave.Error: # channels not
+  specified`). It loaded again on 12/30/26 with Smart App Control still on; the reason is
+  unknown. If the block returns, use the workflow. Don't turn Smart App Control off to get
+  around it.
 
 ## Conventions worth knowing
 
@@ -62,9 +92,9 @@ or returning visitors keep serving a stale version.
   `docs/exercise-reference.html` with the change. Mat reviews exercises from that file. It used to
   render live from the JS, which left its file date frozen for days and read as "not updated"; it's
   now a static snapshot, so it only stays current if it's rebuilt every time.
-- **After editing any pose's `name` or `cue`**, re-run `python tools/generate-voice.py` — it
-  reads `poses.js` directly, content-hashes filenames (so stale audio can't be served), and
-  prunes clips no longer referenced.
+- **After editing any exercise or pose `name` or `cue`**, render narration (see Narration
+  above). The generator reads `exercises.js` and `poses.js` directly, content-hashes filenames
+  (so stale audio can't be served), and prunes clips no longer referenced.
 - **Versioning**: version lives in `package.json` + `public/js/app.js` (`APP_VERSION`) + git tags.
   Bump only when explicitly asked — this project has previously stayed pinned at one version
   across many feature commits by request.
