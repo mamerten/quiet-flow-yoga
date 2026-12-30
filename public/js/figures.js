@@ -251,9 +251,11 @@ const KT_PLANK = {
   legs: [[[76, 105], [92, 118]], [[72, 106], [87, 118]]],
   prop: KT_FLOOR,
 };
+// The lifted hand draws in under the chest with the elbow up and back, toward
+// the hips. An elbow below the hand would be bending backwards.
 const KT_LIFT = {
   head: [16, 62], headR: 7, neck: [24, 68], hip: [58, 94],
-  arms: [[[24, 93], [24, 118]], [[32, 90], [38, 80]]],
+  arms: [[[24, 93], [24, 118]], [[42, 64], [36, 91]]],
   legs: [[[76, 106], [92, 118]], [[72, 112], [52, 114]]],
   prop: KT_FLOOR,
 };
@@ -899,7 +901,7 @@ window.FIGURES = {
     }),
     stick({
       head: [20, 68], headR: 7, neck: [28, 74], hip: [60, 82],
-      arms: [[[26, 96], [24, 118]], [[37, 88], [43, 78]]],
+      arms: [[[26, 96], [24, 118]], [[46, 61], [40, 89]]],
       legs: [[[76, 100], [82, 118]], [[48, 100], [34, 110]]],
       prop: KT_FLOOR,
     }),
@@ -1105,7 +1107,7 @@ window.FIGURES = {
     stick(KT_PLANK),
     stick({
       head: [16, 62], headR: 7, neck: [24, 68], hip: [58, 94],
-      arms: [[[24, 93], [24, 118]], [[32, 90], [38, 80]]],
+      arms: [[[24, 93], [24, 118]], [[42, 64], [36, 91]]],
       legs: [[[76, 106], [92, 118]], [[36, 98], [44, 116]]],
       prop: KT_FLOOR,
     }),
@@ -1385,7 +1387,7 @@ window.FIGURES = {
     }),
     stick({
       head: [19, 88], headR: 7, neck: [29, 94], hip: [60, 88],
-      arms: [[[30, 116], [10, 118]], [[42, 108], [48, 92]]],
+      arms: [[[30, 116], [10, 118]], [[46, 78], [38, 105]]],
       legs: [[[76, 109], [91, 118]], [[68, 112], [49, 114]]],
       prop: KT_FLOOR,
     }),

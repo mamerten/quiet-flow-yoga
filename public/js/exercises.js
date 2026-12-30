@@ -895,6 +895,7 @@ window.EXERCISES = [
     name: 'Kneeling Hip Hinge',
     figure: 'kneelingHipHingeFlow',
     surface: 'ground',
+    difficulty: 'E',
     cue: 'Kneel tall on both knees with the tops of your feet flat on the floor and your hips stacked over your knees. Keeping your back flat and your ribs down, push your hips back and let your chest travel forward, then squeeze your glutes to drive the hips forward and stand tall on your knees again.',
   },
   {
