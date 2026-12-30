@@ -187,6 +187,7 @@ window.EXERCISES = [
     name: 'Standing Toe Touch',
     figure: 'toeTouchFlow',
     surface: 'standing',
+    difficulty: 'E',
     cue: 'Stand tall, then fold forward from your hips and reach for your toes, keeping your knees soft. Let your head hang and breathe into it. For an even deeper stretch, grab your ankles and gently pull your chest toward your legs, or stand on a towel and pull on its ends.',
   },
   {
@@ -528,6 +529,7 @@ window.EXERCISES = [
     figure: 'butterflySit',
     surface: 'ground',
     group: 'butterflies',
+    difficulty: 'E',
     cue: 'Sit with the soles of your feet together, knees out. Gently rock side to side with a steady, easy breath.',
   },
   {
@@ -791,7 +793,7 @@ window.EXERCISES = [
   },
   {
     id: 'standing-hip-opener',
-    name: 'Standing Hip Opener',
+    name: 'Slow Standing Hip Opener',
     figure: 'hipOpenerFlow',
     surface: 'standing',
     group: 'gate-openers',
@@ -885,7 +887,8 @@ window.EXERCISES = [
     figure: 'squatRollHipLiftFlow',
     surface: 'ground',
     difficulty: 'H',
-    cue: 'Squat on the balls of your feet with your heels up and your hands on the floor behind you. Roll forward, lowering your knees to the floor with your toes tucked flat underneath, then lift your hips up and forward as you open the front of your body. Roll back into the squat and repeat.',
+    group: 'toe-squats',
+    cue: 'Squat on the balls of your feet, heels up. Put both hands on the floor behind you, on your fingertips, about a foot behind your heels, arms straight. Roll forward onto your knees, push your hips forward and open your chest. Then roll back into the squat, hands coming forward to balance, and repeat.',
   },
   {
     id: 'kneeling-hip-hinge',
@@ -913,7 +916,7 @@ window.EXERCISES = [
     name: 'Toe Squat Hold',
     figure: 'toeSquatHold',
     surface: 'standing',
-    group: 'squats',
+    group: ['squats', 'toe-squats'],
     cue: 'Squat all the way down onto the balls of your feet with your heels lifted, balancing there with your arms reaching forward and your hands off the floor. Let the stretch work through your toes and the soles of your feet. Hold and breathe.',
   },
   {
@@ -1095,11 +1098,12 @@ window.EXERCISES = [
     name: 'Good Mornings',
     figure: 'goodMorningFlow',
     surface: 'standing',
+    difficulty: 'E',
     cue: 'Stand with your feet hip width and your hands behind your head, elbows wide. Keeping your back flat and a soft bend in your knees, push your hips back and hinge your chest forward until your torso is about parallel to the floor. Squeeze your glutes to stand back up.',
   },
   {
     id: 'open-the-gate',
-    name: 'Open the Gate',
+    name: 'Break Open the Gate',
     figure: 'openGateFlow',
     surface: 'standing',
     group: 'gate-openers',
@@ -1262,7 +1266,7 @@ window.EXERCISES = [
     figure: 'standingButterflyFlow',
     surface: 'standing',
     needsWall: true,
-    group: 'butterflies',
+    group: ['butterflies', 'gate-openers'],
     cue: 'Hold a wall or something sturdy with one hand. Lift your other leg on its own until the thigh points straight ahead, knee bent 90 degrees, then swing it open to the side. Use your free hand to press the inside of that knee open further, stretching your inner thigh. Switch sides halfway through.',
   },
   {
@@ -1294,6 +1298,7 @@ window.EXERCISES = [
     name: '90/90 Get-Up',
     figure: 'noHandsGetUpFlow',
     surface: 'ground',
+    difficulty: 'H',
     cue: 'From standing, sit down and lie back until your head touches the floor. Swing up to sitting and drop both knees to one side into a 90/90. Drive your hips up onto both knees, step one foot forward and stand. No hands at any point. Alternate sides.',
   },
   {
@@ -1302,6 +1307,7 @@ window.EXERCISES = [
     name: 'One-Hand, One-Foot Get-Up',
     figure: 'oneHandGetUpFlow',
     surface: 'ground',
+    difficulty: 'H',
     cue: 'Stand on one foot. Put one hand on the floor, lower yourself to sit, and lie back until your head touches. Rock up and stand again using only that hand and foot, keeping the other foot off the floor. Switch sides each time.',
   },
   {

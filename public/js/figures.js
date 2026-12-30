@@ -186,6 +186,10 @@ function stick(spec) {
 // Shared bases. Several exercises differ only in what the arms are doing, and
 // several flip books deliberately hold the lower body fixed across frames so
 // the eye reads the one thing that actually moves.
+// A hand resting on its fingertips: three spread fingers from the wrist down
+// to a floor line at y = wrist + 6.
+const FINGERTIPS = (x, y) => [-4.5, 0, 4.5]
+  .map((dx) => BONE(x, y, x + dx, y + 5.5, 2, 1.6)).join('');
 const STAND_FRONT = { head: [50, 17], neck: [50, 28], shoulders: [[38, 33], [62, 33]], hip: [50, 80] };
 const LEGS_FRONT = [[[45, 106], [43, 133]], [[55, 106], [57, 133]]];
 const LEGS_SIDE = [[[46, 106], [43, 133]], [[52, 106], [55, 133]]];
@@ -2377,6 +2381,7 @@ window.FIGURES = {
   // the feet with the hands planted behind, then rolling forward as the knees
   // come down, then the knees on the floor with the hips lifted and pressed
   // forward as the body arches back over the hands (Squat Roll to Hip Lift).
+  // A fourth frame brings the roll back, with the hands swung forward.
   // The feet are drawn explicitly and pinned in all three frames, heel up with
   // the toes tucked flat on the floor, because that foot position is what the
   // whole movement rolls over. In the last frame the knee stays sharply bent
@@ -2385,24 +2390,31 @@ window.FIGURES = {
   squatRollHipLiftFlow: animatedFigure([
     stick({
       head: [66, 69], headR: 7, neck: [70, 80], hip: [55, 110],
-      arms: [[[76, 105], [80, 130]]],
+      arms: [[[67, 103], [70, 126]], [[79, 105], [85, 126]]],
       legs: [[[30, 104], [52, 120]]],
       prop: GROUND(6, 94, 132),
-      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4),
+      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4) + FINGERTIPS(70, 126) + FINGERTIPS(85, 126) + BONE(61, 69, 57.5, 70, 3.4, 1.8),
     }),
     stick({
       head: [78, 70], headR: 7, neck: [72, 80], hip: [47, 104],
-      arms: [[[77, 105], [80, 130]]],
+      arms: [[[68, 103], [70, 126]], [[80, 105], [85, 126]]],
       legs: [[[27, 118], [52, 120]]],
       prop: GROUND(6, 94, 132),
-      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4),
+      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4) + FINGERTIPS(70, 126) + FINGERTIPS(85, 126) + BONE(73, 70, 69.5, 71, 3.4, 1.8),
     }),
     stick({
-      head: [76, 76], headR: 7, neck: [68, 84], hip: [40, 106],
-      arms: [[[74, 107], [80, 130]]],
+      head: [76, 76], headR: 7, neck: [68, 84], hip: [40, 106], spineBow: -7,
+      arms: [[[65, 105], [70, 126]], [[77, 107], [85, 126]]],
       legs: [[[26, 128], [52, 120]]],
       prop: GROUND(6, 94, 132),
-      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4),
+      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4) + FINGERTIPS(70, 126) + FINGERTIPS(85, 126) + BONE(72, 72, 69.8, 68.8, 3.4, 1.8),
+    }),
+    stick({
+      head: [35, 72], headR: 7, neck: [42, 83], hip: [55, 110],
+      arms: [[[29, 103], [15, 126]], [[38, 107], [28, 126]]],
+      legs: [[[30, 104], [52, 120]]],
+      prop: GROUND(6, 94, 132),
+      extra: BONE(52, 120, 50, 131, W.foot[0], W.foot[1]) + BONE(50, 131, 41, 132, W.foot[1], 1.4) + FINGERTIPS(15, 126) + FINGERTIPS(28, 126) + BONE(30, 73, 26.5, 74, 3.4, 1.8),
     }),
   ]),
 
