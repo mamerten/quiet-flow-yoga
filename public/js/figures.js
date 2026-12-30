@@ -272,6 +272,19 @@ const PLANK = {
   prop: GROUND(8, 98, 112),
 };
 
+// A twisting crab, seen from the side. Two things a one-colour side view can't
+// otherwise show: an arm passing in FRONT of the torso (drawn first in the card
+// colour, a little fatter, so it keeps an outline) and the rotation itself (a
+// curved arrow). The nose turning from up to down says the same about the head.
+const OVER_ARM = (s, e, h) => {
+  const arm = (grow) => BONE(s[0], s[1], e[0], e[1], W.upperArm[0] + grow, W.upperArm[1] + grow)
+    + BONE(e[0], e[1], h[0], h[1], W.forearm[0] + grow, W.forearm[1] + grow);
+  return arm(1.8).replace(/fill="currentColor"/g, 'fill="var(--card, #fff)"') + arm(0);
+};
+const NOSE = (x1, y1, x2, y2) => BONE(x1, y1, x2, y2, 3.4, 1.8);
+const TURN_ARROW = '<path d="M60 56 Q46 32 24 44 M32 45 L24 44 L27.6 37" fill="none" stroke="currentColor"'
+  + ' stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>';
+
 window.FIGURES = {
   // ============================================================
   // Yoga figures (public/js/poses.js)
@@ -958,26 +971,35 @@ window.FIGURES = {
     }),
   ]),
 
-  // C139 - 2-frame flip book, side view, on crabReachFlow's body: the crab hold,
+  // C139 - 3-frame flip book, side view, on crabReachFlow's body: the crab hold,
   // then one hand and the opposite foot lifted with the chest opened and the
   // lifted arm swept up and across, the knee bent the right way with the foot
-  // hanging below it (Crab to Twist). It sits with Crab Reach and Crab Toe Touch
+  // hanging below it (Crab to Twist). The twist is carried by OVER_ARM and TURN_ARROW. It sits with Crab Reach and Crab Toe Touch
   // and is drawn like them. The first version was drawn from overhead, where the
   // shoulder bar turned and the arm crossed the chest, and it read as a figure
   // with a hand on its head; a side crab is how the rest of the family is drawn
   // and how it is recognised.
   crabTwistFlow: animatedFigure([
     stick({
-      head: [20, 70], headR: 7, neck: [28, 80], hip: [62, 82],
-      arms: [[[24, 102], [22, 122]], [[31, 100], [29, 122]]],
-      legs: [[[86, 84], [88, 122]], [[82, 86], [80, 122]]],
+      head: [22, 68], headR: 7, neck: [30, 78], hip: [62, 82],
+      arms: [[[26, 100], [24, 122]], [[34, 100], [32, 122]]],
+      legs: [[[86, 84], [88, 122]], [[81, 86], [79, 122]]],
       prop: GROUND(6, 96, 124),
+      extra: NOSE(27, 67, 31.5, 66),
     }),
     stick({
-      head: [22, 64], headR: 7, neck: [30, 76], hip: [62, 78],
-      arms: [[[24, 100], [22, 122]], [[42, 56], [58, 42]]],
+      head: [22, 66], headR: 7, neck: [31, 77], shoulders: [[29, 86], [35, 69]], hip: [62, 80],
+      arms: [[[25, 104], [24, 122]]],
       legs: [[[86, 80], [88, 122]], [[80, 62], [90, 82]]],
-      prop: GROUND(6, 96, 124),
+      prop: GROUND(6, 96, 124) + TURN_ARROW,
+      extra: NOSE(18, 66, 13.5, 67) + OVER_ARM([35, 69], [50, 54], [36, 42]),
+    }),
+    stick({
+      head: [23, 66], headR: 7, neck: [31, 77], shoulders: [[29, 86], [35, 69]], hip: [62, 80],
+      arms: [[[25, 104], [24, 122]]],
+      legs: [[[86, 80], [88, 122]], [[80, 62], [90, 82]]],
+      prop: GROUND(6, 96, 124) + TURN_ARROW,
+      extra: NOSE(20, 70, 16.5, 74.5) + OVER_ARM([35, 69], [46, 90], [22, 102]),
     }),
   ]),
 
@@ -1469,18 +1491,21 @@ window.FIGURES = {
       arms: [[[26, 100], [24, 122]], [[34, 100], [32, 122]]],
       legs: [[[86, 84], [88, 122]], [[81, 86], [79, 122]]],
       prop: GROUND(2, 98, 124),
+      extra: NOSE(27, 67, 31.5, 66),
     }),
     stick({
-      head: [28, 66], headR: 7, neck: [34, 77], hip: [62, 80],
-      arms: [[[30, 100], [29, 122]], [[48, 92], [28, 94]]],
+      head: [22, 66], headR: 7, neck: [31, 77], shoulders: [[29, 86], [35, 69]], hip: [62, 80],
+      arms: [[[25, 104], [24, 122]]],
       legs: [[[86, 82], [88, 122]], [[81, 84], [79, 122]]],
-      prop: GROUND(2, 98, 124),
+      prop: GROUND(2, 98, 124) + TURN_ARROW,
+      extra: NOSE(18, 66, 13.5, 67) + OVER_ARM([35, 69], [52, 70], [34, 86]),
     }),
     stick({
-      head: [30, 68], headR: 7, neck: [36, 79], hip: [62, 80],
-      arms: [[[32, 100], [31, 122]], [[18, 80], [3, 74]]],
+      head: [23, 66], headR: 7, neck: [31, 77], shoulders: [[29, 86], [35, 69]], hip: [62, 80],
+      arms: [[[25, 104], [24, 122]]],
       legs: [[[86, 82], [88, 122]], [[81, 84], [79, 122]]],
-      prop: GROUND(2, 98, 124),
+      prop: GROUND(2, 98, 124) + TURN_ARROW,
+      extra: NOSE(20, 70, 16.5, 74.5) + OVER_ARM([35, 72], [23, 87], [5, 99]),
     }),
   ]),
 
