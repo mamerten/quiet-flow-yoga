@@ -1251,6 +1251,7 @@ window.EXERCISES = [
   {
     id: 'kneeling-rock-back',
     name: 'Kneeling Rock-Back',
+    group: 'half-splits',
     figure: 'kneelingRockBackFlow',
     surface: 'ground',
     cue: 'Kneel with one foot forward and press your hips ahead to stretch the back hip. Then rock back toward your rear heel, straightening the front leg, toes up, and fold over it. Rock slowly between the two. Switch legs halfway through.',
@@ -1314,6 +1315,7 @@ window.EXERCISES = [
   {
     id: 'half-split-twist',
     name: 'Half Split Twist',
+    group: 'half-splits',
     figure: 'halfSplitTwistFlow',
     surface: 'ground',
     cue: 'Kneel on one knee with the other leg straight out in front, heel down. Twist your chest toward the straight leg, that hand on the floor behind you and the other hand across on the opposite shoulder. Then unwind and fold forward over the leg. Flow between the two. Switch legs halfway through.',

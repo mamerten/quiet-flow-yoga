@@ -1292,7 +1292,7 @@ window.FIGURES = {
   halfSplitTwistFlow: animatedFigure([
     stick({
       head: [60, 42], headR: 7, neck: [61, 54], shoulders: [[50, 60], [72, 58]], hip: [54, 95],
-      arms: [[[35, 66], [68, 59]], [[80, 87], [83, 118]]],
+      arms: [[[45, 82], [69, 63]], [[80, 87], [83, 118]]],
       legs: [[[62, 119], [89, 119]], [[32, 107], [10, 119]]],
       prop: GROUND(2, 98, 123),
       extra: BONE(10, 119, 7, 109, W.foot[0], W.foot[1]),
