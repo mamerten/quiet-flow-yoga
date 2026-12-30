@@ -1284,6 +1284,28 @@ window.FIGURES = {
     }),
   ]),
 
+  // C161 - 2-frame flip book: kneeling with one leg straight out in front,
+  // heel down. First the chest turned open, one hand on the floor behind and
+  // the other arm across to the opposite shoulder, then folded forward over the
+  // straight leg with both hands down (Half Split Twist). The legs never move.
+  // Frame one shows both shoulders, which is what reads as the twist.
+  halfSplitTwistFlow: animatedFigure([
+    stick({
+      head: [60, 42], headR: 7, neck: [61, 54], shoulders: [[50, 60], [72, 58]], hip: [54, 95],
+      arms: [[[35, 66], [68, 59]], [[80, 87], [83, 118]]],
+      legs: [[[62, 119], [89, 119]], [[32, 107], [10, 119]]],
+      prop: GROUND(2, 98, 123),
+      extra: BONE(10, 119, 7, 109, W.foot[0], W.foot[1]),
+    }),
+    stick({
+      head: [23, 66], headR: 7, neck: [31, 72], hip: [54, 95],
+      arms: [[[30, 96], [25, 119]], [[38, 96], [36, 119]]],
+      legs: [[[62, 119], [89, 119]], [[32, 107], [10, 119]]],
+      prop: GROUND(2, 98, 123),
+      extra: BONE(10, 119, 7, 109, W.foot[0], W.foot[1]),
+    }),
+  ]),
+
   // C154 - 3-frame flip book, front view, one hand on a wall: the free leg
   // lifted with the thigh pointing straight ahead and the shin hanging, then
   // swung open to the side, then the free hand on the inside of that knee

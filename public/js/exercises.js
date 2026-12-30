@@ -1311,6 +1311,13 @@ window.EXERCISES = [
     surface: 'ground',
     cue: 'Get into a crab with your hips up. Lift one hand, turn your chest toward the other one, and reach across and out to the side as far as you can, letting your whole torso rotate. Return to the crab and reach with the other hand.',
   },
+  {
+    id: 'half-split-twist',
+    name: 'Half Split Twist',
+    figure: 'halfSplitTwistFlow',
+    surface: 'ground',
+    cue: 'Kneel on one knee with the other leg straight out in front, heel down. Twist your chest toward the straight leg, that hand on the floor behind you and the other hand across on the opposite shoulder. Then unwind and fold forward over the leg. Flow between the two. Switch legs halfway through.',
+  },
 ];
 
 // How many exercises of a group one run may deal. A group not listed here is

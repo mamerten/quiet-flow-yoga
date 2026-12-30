@@ -112,7 +112,7 @@ const SUBSECTIONS = {
       'kneeling-thoracic-rotation', 'kneeling-rest',
       // kneeling and low lunges
       'worlds-greatest-stretch', 'lunge-reach-twist', 'couch-stretch',
-      'kneeling-ankle-stretch', 'kneeling-hip-hinge', 'kneeling-rock-back', 'reverse-nordic-curl', 'kneeling-lean-rotate',
+      'kneeling-ankle-stretch', 'kneeling-hip-hinge', 'kneeling-rock-back', 'half-split-twist', 'reverse-nordic-curl', 'kneeling-lean-rotate',
       'squat-roll-hip-lift',
       // face down
       'superman-hold', 'prone-w-rotation', 'prone-elbow-rotation', 'tennis-ball-to-toilet-paper-roll',
